@@ -4,7 +4,7 @@ import { useLanguage } from "@/hooks/use-language";
 import { useLocation } from "@/hooks/use-location";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
-import { useState, useEffect }veo-3.0-generate-preview from "react";
+import { useState, useEffect } from "react";
 
 type MarketData = {
   crop: string;
