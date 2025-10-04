@@ -5,11 +5,11 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 
 const marketData = [
-  { crop: 'Wheat', price: '₹2,275', market: 'Delhi' },
-  { crop: 'Rice (Basmati)', price: '₹3,800', market: 'Punjab' },
-  { crop: 'Cotton', price: '₹7,100', market: 'Gujarat' },
-  { crop: 'Soybean', price: '₹4,500', market: 'Maharashtra' },
-  { crop: 'Tomato', price: '₹1,500', market: 'Karnataka' },
+  { crop: 'Onion', price: '₹2,500', market: 'Nashik' },
+  { crop: 'Potato', price: '₹1,800', market: 'Agra' },
+  { crop: 'Tomato', price: '₹2,000', market: 'Bengaluru' },
+  { crop: 'Wheat', price: '₹2,275', market: 'Ludhiana' },
+  { crop: 'Paddy (Rice)', price: '₹2,183', market: 'Karnal' },
 ];
 
 
