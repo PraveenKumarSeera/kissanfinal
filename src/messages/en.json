@@ -1,3 +1,4 @@
+
 {
   "appName": "AgriVision",
   "login": {
@@ -83,7 +84,16 @@
     "confidence": "Confidence",
     "remedies": "Remedies",
     "organic": "Organic",
-    "chemical": "Chemical"
+    "chemical": "Chemical",
+    "upload": "Upload File",
+    "camera": "Use Camera",
+    "capture": "Capture Photo",
+    "cameraError": "Camera Access Denied",
+    "cameraPermission": "Please enable camera permissions in your browser settings.",
+    "imagePreview": "Image Preview",
+    "analyzeButton": "Analyze Image",
+    "retakeButton": "Retake / Choose New",
+    "noDiseaseAdvice": "Our analysis did not detect any common diseases on this leaf. Continue to monitor your crops for any changes."
   },
   "soilAnalysis": {
     "title": "Soil Analysis",
@@ -93,7 +103,13 @@
     "analyzing": "Analyzing Soil...",
     "analysisResults": "Analysis Results",
     "soilType": "Identified Soil Type",
-    "recommendedCrops": "Recommended Crops"
+    "recommendedCrops": "Recommended Crops",
+    "upload": "Upload File",
+    "camera": "Use Camera",
+    "capture": "Capture Photo",
+    "imagePreview": "Image Preview",
+    "analyzeButton": "Analyze Soil",
+    "retakeButton": "Retake / Choose New"
   },
   "seedFertilizerRecommender": {
     "title": "Seed & Fertilizer Recommender",

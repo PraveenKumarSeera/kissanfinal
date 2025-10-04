@@ -83,7 +83,16 @@
     "confidence": "આત્મવિશ્વાસ",
     "remedies": "ઉપાયો",
     "organic": "જૈવિક",
-    "chemical": "રાસાયણિક"
+    "chemical": "રાસાયણિક",
+    "upload": "ફાઇલ અપલોડ કરો",
+    "camera": "કેમેરાનો ઉપયોગ કરો",
+    "capture": "ફોટો પાડો",
+    "cameraError": "કૅમેરા ઍક્સેસ નકાર્યો",
+    "cameraPermission": "કૃપા કરીને તમારી બ્રાઉઝર સેટિંગ્સમાં કૅમેરા પરવાનગીઓ સક્ષમ કરો.",
+    "imagePreview": "છબી પૂર્વાવલોકન",
+    "analyzeButton": "છબીનું વિશ્લેષણ કરો",
+    "retakeButton": "ફરીથી લો / નવું પસંદ કરો",
+    "noDiseaseAdvice": "અમારા વિશ્લેષણમાં આ પાંદડા પર કોઈ સામાન્ય રોગ મળ્યો નથી. કોઈપણ ફેરફારો માટે તમારા પાકની દેખરેખ ચાલુ રાખો."
   },
   "soilAnalysis": {
     "title": "માટીનું વિશ્લેષણ",
@@ -93,7 +102,13 @@
     "analyzing": "માટીનું વિશ્લેષણ કરી રહ્યું છે...",
     "analysisResults": "વિશ્લેષણ પરિણામો",
     "soilType": "ઓળખાયેલ માટીનો પ્રકાર",
-    "recommendedCrops": "ભલામણ કરેલા પાક"
+    "recommendedCrops": "ભલામણ કરેલા પાક",
+    "upload": "ફાઇલ અપલોડ કરો",
+    "camera": "કેમેરાનો ઉપયોગ કરો",
+    "capture": "ફોટો પાડો",
+    "imagePreview": "છબી પૂર્વાવલોકન",
+    "analyzeButton": "માટીનું વિશ્લેષણ કરો",
+    "retakeButton": "ફરીથી લો / નવું પસંદ કરો"
   },
   "seedFertilizerRecommender": {
     "title": "બીજ અને ખાતર ભલામણકર્તા",
@@ -137,7 +152,7 @@
     "regionLabel": "પ્રદેશ",
     "cropLabel": "પાક",
     "cropPlaceholder": "દા.ત., ઘઉં",
-    "generateButton": "કેલેન્ડર બનાવો",
+    "generateButton": "કેલેન્ડर બનાવો",
     "generating": "બનાવી રહ્યું છે...",
     "calendarFor": "માટે કેલેન્ડર",
     "activity": "પ્રવૃત્τι",

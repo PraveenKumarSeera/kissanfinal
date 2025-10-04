@@ -1,3 +1,4 @@
+
 {
   "appName": "అగ్రివిజన్",
   "login": {
@@ -83,7 +84,16 @@
     "confidence": "విశ్వాసం",
     "remedies": "నివారణలు",
     "organic": "సేంద్రీయ",
-    "chemical": "రసాయన"
+    "chemical": "రసాయన",
+    "upload": "ఫైల్ అప్‌లోడ్ చేయండి",
+    "camera": "కెమెరా ఉపయోగించండి",
+    "capture": "ఫోటో తీయండి",
+    "cameraError": "కెమెరా యాక్సెస్ నిరాకరించబడింది",
+    "cameraPermission": "దయచేసి మీ బ్రౌజర్ సెట్టింగ్‌లలో కెమెరా అనుమతులను ప్రారంభించండి.",
+    "imagePreview": "చిత్రం ప్రివ్యూ",
+    "analyzeButton": "చిత్రాన్ని విశ్లేషించండి",
+    "retakeButton": "మళ్లీ తీయండి / కొత్తది ఎంచుకోండి",
+    "noDiseaseAdvice": "మా విశ్లేషణలో ఈ ఆకుపై సాధారణ వ్యాధులు ఏవీ కనుగొనబడలేదు. ఏవైనా మార్పుల కోసం మీ పంటలను పర్యవేక్షించడం కొనసాగించండి."
   },
   "soilAnalysis": {
     "title": "నేల విశ్లేషణ",
@@ -93,7 +103,13 @@
     "analyzing": "నేలను విశ్లేషిస్తోంది...",
     "analysisResults": "విశ్లేషణ ఫలితాలు",
     "soilType": "గుర్తించబడిన నేల రకం",
-    "recommendedCrops": "సిఫార్సు చేయబడిన పంటలు"
+    "recommendedCrops": "సిఫార్సు చేయబడిన పంటలు",
+    "upload": "ఫైల్ అప్‌లోడ్ చేయండి",
+    "camera": "కెమెరా ఉపయోగించండి",
+    "capture": "ఫోటో తీయండి",
+    "imagePreview": "చిత్రం ప్రివ్యూ",
+    "analyzeButton": "నేలను విశ్లేషించండి",
+    "retakeButton": "మళ్లీ తీయండి / కొత్తది ఎంచుకోండి"
   },
   "seedFertilizerRecommender": {
     "title": "విత్తన & ఎరువుల సిఫార్సుదారు",
@@ -140,7 +156,7 @@
     "generateButton": "క్యాలెండర్‌ను రూపొందించండి",
     "generating": "సృష్టిస్తోంది...",
     "calendarFor": "కోసం క్యాలెండర్",
-    "activity": "కార్యకలాపం",
+    "activity": "కార్యాచరణ",
     "date": "తేదీ / కాలం",
     "notes": "గమనికలు"
   },
@@ -149,7 +165,7 @@
     "description": "మీ వ్యవసాయ వివరాల ఆధారంగా మీకు సరైన ప్రభుత్వ పథకాలను కనుగొనండి.",
     "cropTypeLabel": "పంట రకం(లు) (ఐచ్ఛికం)",
     "cropTypePlaceholder": "ఉదా., గోధుమ, చెరకు",
-    "farmSizeLabel": "వ్యవసాయ క్షేత్రం పరిమాణం",
+    "farmSizeLabel": "వ్యవసాయ పరిమాణం",
     "farmSizePlaceholder": "ఉదా., 5 ఎకరాలు",
     "irrigationTypeLabel": "నీటిపారుదల రకం",
     "irrigationTypePlaceholder": "ఒక నీటిపారుదల రకాన్ని ఎంచుకోండి",
@@ -161,14 +177,14 @@
     "purposeLabel": "ప్రయోజనం",
     "purposePlaceholder": "మీ ప్రాథమిక అవసరాన్ని ఎంచుకోండి",
     "purposes": {
-      "loan": "రుణం",
+      "loan": "ఋణం",
       "subsidy": "సబ్సిడీ",
       "insurance": "భీమా",
       "machinery": "యంత్రాంగం"
     },
     "findSchemes": "పథకాలను కనుగొనండి",
     "findingSchemes": "పథకాలను కనుగొంటోంది...",
-    "suggestedSchemes": "సూచించిన పథకాలు",
+    "suggestedSchemes": "సూచించబడిన పథకాలు",
     "schemeName": "పథకం పేరు",
     "benefits": "ప్రయోజనాలు",
     "eligibility": "అర్హత",
@@ -178,7 +194,7 @@
   "chat": {
     "title": "అగ్రివిజన్ సహాయకుడు",
     "placeholder": "ఒక ప్రశ్న అడగండి లేదా మైక్ ఉపయోగించండి...",
-    "listening": "వింటున్నది..."
+    "listening": "వింటోంది..."
   },
   "userNav": {
     "profile": "ప్రొఫైల్",
@@ -189,6 +205,8 @@
   "general": {
     "error": "ఒక లోపం సంభవించింది",
     "tryAgain": "దయచేసి మళ్ళీ ప్రయత్నించండి.",
-    "readAloud": "గట్టిగా చదువు"
+    "readAloud": "గట్టిగా చదవండి"
   }
 }
+
+    

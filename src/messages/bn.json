@@ -1,3 +1,4 @@
+
 {
   "appName": "এগ্রিভিশন",
   "login": {
@@ -38,7 +39,7 @@
     "cropRecommendation": "ফসল সুপারিশ",
     "diseaseDetection": "রোগ সনাক্তকরণ",
     "soilAnalysis": "মাটি বিশ্লেষণ",
-    "seedFertilizerRecommender": "বীজ ও সার সুপারিশকারী",
+    "seedFertilizerRecommender": "বীج ও সার সুপারিশকারী",
     "cropCalendar": "ফসল ক্যালেন্ডার",
     "schemeSuggester": "প্রকল্প পরামর্শক",
     "heatSafety": "তাপ নিরাপত্তা",
@@ -83,7 +84,16 @@
     "confidence": "আত্মবিশ্বাস",
     "remedies": " প্রতিকার",
     "organic": "জৈব",
-    "chemical": "রাসায়নিক"
+    "chemical": "রাসায়নিক",
+    "upload": "ফাইল আপলোড করুন",
+    "camera": "ক্যামেরা ব্যবহার করুন",
+    "capture": "ছবি তুলুন",
+    "cameraError": "ক্যামেরা অ্যাক্সেস अस्वीकार করা হয়েছে",
+    "cameraPermission": "অনুগ্রহ করে আপনার ব্রাউজার সেটিংসে ক্যামেরা অনুমতি সক্ষম করুন।",
+    "imagePreview": "ছবির ಪೂರ್ವವೀಕ್ಷಣೆ",
+    "analyzeButton": "ছবি বিশ্লেষণ করুন",
+    "retakeButton": "আবার তুলুন / নতুন চয়ন করুন",
+    "noDiseaseAdvice": "আমাদের বিশ্লেষণে এই পাতায় কোনো সাধারণ রোগ সনাক্ত হয়নি। কোনো পরিবর্তনের জন্য আপনার ফসল পর্যবেক্ষণ চালিয়ে যান।"
   },
   "soilAnalysis": {
     "title": "মাটি বিশ্লেষণ",
@@ -93,10 +103,16 @@
     "analyzing": "মাটি বিশ্লেষণ করা হচ্ছে...",
     "analysisResults": "বিশ্লেষণের ফলাফল",
     "soilType": "শনাক্তকৃত মাটির ধরন",
-    "recommendedCrops": "সুপারিশকৃত ফসল"
+    "recommendedCrops": "সুপারিশকৃত ফসল",
+    "upload": "ফাইল আপলোড করুন",
+    "camera": "ক্যামেরা ব্যবহার করুন",
+    "capture": "ছবি তুলুন",
+    "imagePreview": "ছবির ಪೂರ್ವವೀಕ್ಷಣೆ",
+    "analyzeButton": "মাটি বিশ্লেষণ করুন",
+    "retakeButton": "আবার তুলুন / নতুন চয়ন করুন"
   },
   "seedFertilizerRecommender": {
-    "title": "বীজ ও সার সুপারিশকারী",
+    "title": "বীج ও সার সুপারিশকারী",
     "description": "আপনার মাটি এবং জলবায়ুর জন্য সেরা বীজ এবং সার খুঁজুন।",
     "cropLabel": "ফসল (ঐচ্ছিক)",
     "cropPlaceholder": "যেমন, ধান, গম",
@@ -119,7 +135,7 @@
     "quantityLabel": "পরিมาณ",
     "quantityPlaceholder": "যেমন, 50 কেজি",
     "priceLabel": "দাম",
-    "pricePlaceholder": "যেমন, ₹30 প্রতি কেজি",
+    "pricePlaceholder": "যেমন, ₹30 प्रति কেজি",
     "locationLabel": "অবস্থান",
     "locationPlaceholder": "যেমন, নাসিক, মহারাষ্ট্র",
     "qualityLabel": "ഗുണനിലവാര ವಿವರಗಳು",
@@ -167,7 +183,7 @@
       "machinery": "যন্ত্রপাতি"
     },
     "findSchemes": "প্রকল্প খুঁজুন",
-    "findingSchemes": "প্রকল্প খোঁজা হচ্ছে...",
+    "findingSchemes": "প্রকল্প খোঁجا হচ্ছে...",
     "suggestedSchemes": "প্রস্তাবিত প্রকল্পসমূহ",
     "schemeName": "প্রকল্পের নাম",
     "benefits": "সুবিধা",
@@ -192,3 +208,5 @@
     "readAloud": "জোরে পড়ুন"
   }
 }
+
+    
