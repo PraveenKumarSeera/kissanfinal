@@ -28,6 +28,27 @@ export function LanguageSwitcher() {
         <DropdownMenuItem onClick={() => setLanguage('hi')} disabled={language === 'hi'}>
           हिंदी (Hindi)
         </DropdownMenuItem>
+        <DropdownMenuItem onClick={() => setLanguage('bn')} disabled={language === 'bn'}>
+          বাংলা (Bengali)
+        </DropdownMenuItem>
+        <DropdownMenuItem onClick={() => setLanguage('ta')} disabled={language === 'ta'}>
+          தமிழ் (Tamil)
+        </DropdownMenuItem>
+        <DropdownMenuItem onClick={() => setLanguage('te')} disabled={language === 'te'}>
+          తెలుగు (Telugu)
+        </DropdownMenuItem>
+        <DropdownMenuItem onClick={() => setLanguage('mr')} disabled={language === 'mr'}>
+          मराठी (Marathi)
+        </DropdownMenuItem>
+        <DropdownMenuItem onClick={() => setLanguage('gu')} disabled={language === 'gu'}>
+          ગુજરાતી (Gujarati)
+        </DropdownMenuItem>
+        <DropdownMenuItem onClick={() => setLanguage('kn')} disabled={language === 'kn'}>
+          ಕನ್ನಡ (Kannada)
+        </DropdownMenuItem>
+        <DropdownMenuItem onClick={() => setLanguage('ml')} disabled={language === 'ml'}>
+          മലയാളം (Malayalam)
+        </DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>
   );

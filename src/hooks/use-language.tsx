@@ -3,8 +3,15 @@
 import React, { createContext, useContext, useState, useEffect, useMemo, type ReactNode } from 'react';
 import en from '@/messages/en.json';
 import hi from '@/messages/hi.json';
+import bn from '@/messages/bn.json';
+import ta from '@/messages/ta.json';
+import te from '@/messages/te.json';
+import mr from '@/messages/mr.json';
+import gu from '@/messages/gu.json';
+import kn from '@/messages/kn.json';
+import ml from '@/messages/ml.json';
 
-const translations: Record<string, any> = { en, hi };
+const translations: Record<string, any> = { en, hi, bn, ta, te, mr, gu, kn, ml };
 
 type LanguageContextType = {
   language: string;
@@ -29,25 +36,25 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   const handleSetLanguage = (lang: string) => {
     if (translations[lang]) {
       setLanguage(lang);
-      localStorage.setItem('language', lang);
+      if (typeof window !== 'undefined') {
+        localStorage.setItem('language', lang);
+      }
     }
   };
 
   const t = (key: string, ...args: (string | number)[]): string => {
-    // On the server, or before the client has mounted, always use the default language to ensure consistency.
     const effectiveLanguage = isMounted ? language : 'hi';
     const keys = key.split('.');
     let result = translations[effectiveLanguage];
     for (const k of keys) {
       result = result?.[k];
       if (result === undefined) {
-        // Fallback to English if translation is missing in the current language
         let fallback = translations['en'];
         for (const fk of keys) {
           fallback = fallback?.[fk];
         }
         if (fallback === undefined) {
-          return key; // Return the key if no translation is found at all
+          return key;
         }
         result = fallback;
         break;
