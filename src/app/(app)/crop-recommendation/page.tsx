@@ -13,7 +13,7 @@ import { useEffect, useState } from "react";
 import { useToast } from "@/hooks/use-toast";
 
 export default function CropRecommendationPage() {
-    const { t } = useLanguage();
+    const { t, language } = useLanguage();
     const location = useLocation();
     const { toast } = useToast();
     const [isLoading, setIsLoading] = useState(false);
@@ -45,7 +45,8 @@ export default function CropRecommendationPage() {
                 location: formData.location,
                 soilType: formData.soilType,
                 specificSoilCharacteristics: formData.specificSoilCharacteristics,
-                specificWeatherConditions: formData.specificWeatherConditions
+                specificWeatherConditions: formData.specificWeatherConditions,
+                language: language
             });
             setRecommendation(result);
         } catch (error) {

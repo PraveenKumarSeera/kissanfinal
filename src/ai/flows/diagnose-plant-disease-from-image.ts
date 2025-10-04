@@ -17,6 +17,7 @@ const DiagnosePlantDiseaseFromImageInputSchema = z.object({
     .describe(
       'A photo of a plant leaf, as a data URI that must include a MIME type and use Base64 encoding. Expected format: \'data:<mimetype>;base64,<encoded_data>\'.' // prettier-ignore
     ),
+  language: z.string().describe('The language for the response.'),
 });
 export type DiagnosePlantDiseaseFromImageInput = z.infer<
   typeof DiagnosePlantDiseaseFromImageInputSchema
@@ -56,6 +57,8 @@ const prompt = ai.definePrompt({
   input: {schema: DiagnosePlantDiseaseFromImageInputSchema},
   output: {schema: DiagnosePlantDiseaseFromImageOutputSchema},
   prompt: `You are an expert in plant pathology. You will analyze a photo of a plant leaf and identify any potential diseases. If a disease is detected, you will provide both organic and chemical remedies.
+
+Respond in the language: {{{language}}}
 
 Analyze the following image:
 {{media url=photoDataUri}}

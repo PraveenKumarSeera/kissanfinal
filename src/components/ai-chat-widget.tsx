@@ -18,7 +18,7 @@ type Message = {
 };
 
 export function AI_ChatWidget() {
-    const { t } = useLanguage();
+    const { t, language } = useLanguage();
     const [isOpen, setIsOpen] = useState(false);
     const [messages, setMessages] = useState<Message[]>([]);
     const [input, setInput] = useState('');
@@ -51,7 +51,7 @@ export function AI_ChatWidget() {
         setIsLoading(true);
 
         try {
-            const response = await getChatResponse({ text: input });
+            const response = await getChatResponse({ text: input, language: language });
             const assistantMessage: Message = { role: 'assistant', content: response.response };
             setMessages(prev => [...prev, assistantMessage]);
         } catch (error) {

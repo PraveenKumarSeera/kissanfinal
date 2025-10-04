@@ -20,6 +20,7 @@ const GetChatResponseInputSchema = z.object({
     .describe(
       'The user input audio as a data URI that must include a MIME type and use Base64 encoding. Expected format: \'data:<mimetype>;base64,<encoded_data>\'.' 
     ),
+  language: z.string().describe('The language for the response.'),
 });
 export type GetChatResponseInput = z.infer<typeof GetChatResponseInputSchema>;
 
@@ -36,7 +37,11 @@ const prompt = ai.definePrompt({
   name: 'getChatResponsePrompt',
   input: {schema: GetChatResponseInputSchema},
   output: {schema: GetChatResponseOutputSchema},
-  prompt: `You are a helpful AI assistant for farmers. Answer their questions clearly and concisely.\n\n{% if audioDataUri %}
+  prompt: `You are a helpful AI assistant for farmers. Answer their questions clearly and concisely.
+
+Respond in the language: {{{language}}}
+
+{% if audioDataUri %}
 User audio: {{media url=audioDataUri}}
 {% else %}
 User: {{{text}}}

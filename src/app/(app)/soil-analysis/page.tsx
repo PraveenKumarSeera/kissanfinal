@@ -11,7 +11,7 @@ import { useDropzone } from 'react-dropzone';
 import { useToast } from "@/hooks/use-toast";
 
 export default function SoilAnalysisPage() {
-    const { t } = useLanguage();
+    const { t, language } = useLanguage();
     const { toast } = useToast();
     const [file, setFile] = useState<File | null>(null);
     const [preview, setPreview] = useState<string | null>(null);
@@ -47,7 +47,7 @@ export default function SoilAnalysisPage() {
         reader.onload = async () => {
             const base64String = reader.result as string;
             try {
-                const analysisResult = await analyzeSoilAndRecommendCropsFromImage({ soilPhotoDataUri: base64String });
+                const analysisResult = await analyzeSoilAndRecommendCropsFromImage({ soilPhotoDataUri: base64String, language: language });
                 setResult(analysisResult);
             } catch (error) {
                 console.error("Error analyzing soil:", error);
@@ -90,7 +90,7 @@ export default function SoilAnalysisPage() {
                  <Card>
                     <CardContent className="p-6 grid md:grid-cols-2 gap-6 items-center">
                         <div className="relative aspect-square w-full max-w-sm mx-auto rounded-lg overflow-hidden border">
-                             <Image src={preview} alt="Uploaded soil" layout="fill" objectFit="cover" />
+                             <Image src={preview} alt="Uploaded soil" fill objectFit="cover" />
                         </div>
                         <div className="space-y-4">
                             <h3 className="font-semibold text-lg">Image Preview</h3>

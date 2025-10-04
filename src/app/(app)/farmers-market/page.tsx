@@ -12,7 +12,7 @@ import { Loader2, Sparkles } from 'lucide-react';
 import { useToast } from "@/hooks/use-toast";
 
 export default function FarmersMarketPage() {
-    const { t } = useLanguage();
+    const { t, language } = useLanguage();
     const { toast } = useToast();
     const [isGenerating, setIsGenerating] = useState(false);
     const [isSubmitting, setIsSubmitting] = useState(false);
@@ -54,6 +54,7 @@ export default function FarmersMarketPage() {
                 price: formData.price,
                 location: formData.location,
                 qualityDetails: formData.qualityDetails,
+                language: language
             });
             setFormData(prev => ({
                 ...prev,

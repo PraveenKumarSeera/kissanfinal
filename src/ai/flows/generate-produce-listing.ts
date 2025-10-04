@@ -18,6 +18,7 @@ const GenerateProduceListingInputSchema = z.object({
   price: z.string().describe('The price of the produce (e.g., $2 per kg, $15 per box).'),
   location: z.string().describe('The location where the produce is grown.'),
   qualityDetails: z.string().describe('Details about the quality of the produce (e.g., organic, freshly harvested).'),
+  language: z.string().describe('The language for the response.'),
 });
 export type GenerateProduceListingInput = z.infer<typeof GenerateProduceListingInputSchema>;
 
@@ -38,6 +39,8 @@ const prompt = ai.definePrompt({
   prompt: `You are a marketing expert specializing in creating compelling produce listings for farmers.
 
   Given the following information about the produce, generate an appealing title and an engaging description to attract potential buyers.
+
+  Respond in the language: {{{language}}}
 
   Produce Name: {{{produceName}}}
   Variety: {{{variety}}}

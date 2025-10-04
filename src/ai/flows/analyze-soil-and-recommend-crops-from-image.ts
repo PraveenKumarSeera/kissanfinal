@@ -16,6 +16,7 @@ const AnalyzeSoilAndRecommendCropsFromImageInputSchema = z.object({
     .describe(
       "A photo of the soil, as a data URI that must include a MIME type and use Base64 encoding. Expected format: 'data:<mimetype>;base64,<encoded_data>'."
     ),
+  language: z.string().describe('The language for the response.'),
 });
 export type AnalyzeSoilAndRecommendCropsFromImageInput = z.infer<typeof AnalyzeSoilAndRecommendCropsFromImageInputSchema>;
 
@@ -34,6 +35,8 @@ const prompt = ai.definePrompt({
   input: {schema: AnalyzeSoilAndRecommendCropsFromImageInputSchema},
   output: {schema: AnalyzeSoilAndRecommendCropsFromImageOutputSchema},
   prompt: `You are an expert soil analyst and agricultural advisor. A farmer has provided a photo of their soil. Analyze the soil in the photo, identify the soil type, and recommend suitable crops that can be grown in that type of soil.
+
+Respond in the language: {{{language}}}
 
 Soil Photo: {{media url=soilPhotoDataUri}}
 

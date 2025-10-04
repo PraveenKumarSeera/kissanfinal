@@ -10,9 +10,10 @@ import Image from "next/image";
 import { useState, useCallback, useMemo } from "react";
 import { useDropzone } from 'react-dropzone';
 import { useToast } from "@/hooks/use-toast";
+import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 
 export default function DiseaseDetectionPage() {
-    const { t } = useLanguage();
+    const { t, language } = useLanguage();
     const { toast } = useToast();
     const [file, setFile] = useState<File | null>(null);
     const [preview, setPreview] = useState<string | null>(null);
@@ -48,7 +49,7 @@ export default function DiseaseDetectionPage() {
         reader.onload = async () => {
             const base64String = reader.result as string;
             try {
-                const diagnosisResult = await diagnosePlantDiseaseFromImage({ photoDataUri: base64String });
+                const diagnosisResult = await diagnosePlantDiseaseFromImage({ photoDataUri: base64String, language: language });
                 setResult(diagnosisResult);
             } catch (error) {
                 console.error("Error diagnosing disease:", error);
@@ -91,7 +92,7 @@ export default function DiseaseDetectionPage() {
                  <Card>
                     <CardContent className="p-6 grid md:grid-cols-2 gap-6 items-center">
                         <div className="relative aspect-square w-full max-w-sm mx-auto rounded-lg overflow-hidden border">
-                             <Image src={preview} alt="Uploaded leaf" layout="fill" objectFit="cover" />
+                             <Image src={preview} alt="Uploaded leaf" fill objectFit="cover" />
                         </div>
                         <div className="space-y-4">
                             <h3 className="font-semibold text-lg">Image Preview</h3>

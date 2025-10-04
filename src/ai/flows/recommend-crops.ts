@@ -17,6 +17,7 @@ const RecommendCropsInputSchema = z.object({
   soilType: z.string().describe('The type of soil on the farm.'),
   specificSoilCharacteristics: z.string().optional().describe('Specific characteristics about the soil, such as pH level or nutrient deficiencies.'),
   specificWeatherConditions: z.string().optional().describe('Specific weather conditions to consider, such as drought or excessive rainfall.'),
+  language: z.string().describe('The language for the response.'),
 });
 export type RecommendCropsInput = z.infer<typeof RecommendCropsInputSchema>;
 
@@ -35,6 +36,8 @@ const prompt = ai.definePrompt({
   input: {schema: RecommendCropsInputSchema},
   output: {schema: RecommendCropsOutputSchema},
   prompt: `You are an expert agricultural advisor. A farmer will provide you with their location and soil type, and you will recommend a list of suitable crops.
+
+Respond in the language: {{{language}}}
 
 Location: {{{location}}}
 Soil Type: {{{soilType}}}
