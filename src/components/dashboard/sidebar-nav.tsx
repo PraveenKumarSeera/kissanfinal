@@ -67,6 +67,11 @@ export function SidebarNav() {
           href: '/soil-analysis',
           icon: FileScan,
         },
+        {
+          title: t('sidebar.cropCalendar'),
+          href: '/crop-calendar',
+          icon: CalendarDays,
+        },
       ],
     },
     {

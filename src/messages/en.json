@@ -116,6 +116,19 @@
     "submitListing": "Submit Listing",
     "submitting": "Submitting..."
   },
+  "cropCalendar": {
+    "description": "Get personalized reminders for sowing, fertilizing, and harvesting.",
+    "generateTitle": "Generate Crop Calendar",
+    "regionLabel": "Region",
+    "cropLabel": "Crop",
+    "cropPlaceholder": "e.g., Wheat",
+    "generateButton": "Generate Calendar",
+    "generating": "Generating...",
+    "calendarFor": "Calendar for",
+    "activity": "Activity",
+    "date": "Date / Period",
+    "notes": "Notes"
+  },
   "chat": {
     "title": "AgriVision Assistant",
     "placeholder": "Ask a question or use the mic...",

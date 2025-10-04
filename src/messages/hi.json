@@ -116,6 +116,19 @@
     "submitListing": "लिस्टिंग जमा करें",
     "submitting": "जमा हो रहा है..."
   },
+  "cropCalendar": {
+    "description": "बुवाई, उर्वरीकरण और कटाई के लिए व्यक्तिगत अनुस्मारक प्राप्त करें।",
+    "generateTitle": "फसल कैलेंडर उत्पन्न करें",
+    "regionLabel": "क्षेत्र",
+    "cropLabel": "फ़सल",
+    "cropPlaceholder": "जैसे, गेहूँ",
+    "generateButton": "कैलेंडर उत्पन्न करें",
+    "generating": "उत्पन्न हो रहा है...",
+    "calendarFor": "के लिए कैलेंडर",
+    "activity": "गतिविधि",
+    "date": "तिथि / अवधि",
+    "notes": "टिप्पणियाँ"
+  },
   "chat": {
     "title": "एग्रीविज़न सहायक",
     "placeholder": "एक प्रश्न पूछें या माइक का उपयोग करें...",

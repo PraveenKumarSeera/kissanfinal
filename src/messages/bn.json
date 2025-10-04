@@ -116,6 +116,19 @@
     "submitListing": "তালিকা জমা দিন",
     "submitting": "জমা দেওয়া হচ্ছে..."
   },
+  "cropCalendar": {
+    "description": "বপন, সার দেওয়া এবং ফসল কাটার জন্য ব্যক্তিগতকৃত অনুস্মারক পান।",
+    "generateTitle": "ফসল ক্যালেন্ডার তৈরি করুন",
+    "regionLabel": "অঞ্চল",
+    "cropLabel": "ফসল",
+    "cropPlaceholder": "যেমন, গম",
+    "generateButton": "ক্যালেন্ডার তৈরি করুন",
+    "generating": "তৈরি করা হচ্ছে...",
+    "calendarFor": "এর জন্য ক্যালেন্ডার",
+    "activity": "কার্যকলাপ",
+    "date": "তারিখ / সময়কাল",
+    "notes": "নোট"
+  },
   "chat": {
     "title": "এগ্রিভিশন सहायक",
     "placeholder": "একটি প্রশ্ন জিজ্ঞাসা করুন বা মাইক ব্যবহার করুন...",

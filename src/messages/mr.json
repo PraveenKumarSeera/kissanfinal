@@ -116,6 +116,19 @@
     "submitListing": "सूची सबमिट करा",
     "submitting": "सबमिट करत आहे..."
   },
+  "cropCalendar": {
+    "description": "पेरणी, खत घालणे आणि कापणीसाठी वैयक्तिकृत स्मरणपत्रे मिळवा.",
+    "generateTitle": "पीक कॅलेंडर तयार करा",
+    "regionLabel": "प्रदेश",
+    "cropLabel": "पीक",
+    "cropPlaceholder": "उदा., गहू",
+    "generateButton": "कॅलेंडर तयार करा",
+    "generating": "तयार करत आहे...",
+    "calendarFor": "साठी कॅलेंडर",
+    "activity": "क्रियाकलाप",
+    "date": "तारीख / कालावधी",
+    "notes": "टिपा"
+  },
   "chat": {
     "title": "अ‍ॅग्रीव्हिजन सहाय्यक",
     "placeholder": "एक प्रश्न विचारा किंवा माइक वापरा...",

@@ -116,6 +116,19 @@
     "submitListing": "સૂચિ સબમિટ કરો",
     "submitting": "સબમિટ કરી રહ્યું છે..."
   },
+  "cropCalendar": {
+    "description": "વાવણી, ખાતર અને લણણી માટે વ્યક્તિગત રીમાઇન્ડર્સ મેળવો.",
+    "generateTitle": "પાક કેલેન્ડર બનાવો",
+    "regionLabel": "પ્રદેશ",
+    "cropLabel": "પાક",
+    "cropPlaceholder": "દા.ત., ઘઉં",
+    "generateButton": "કેલેન્ડર બનાવો",
+    "generating": "બનાવી રહ્યું છે...",
+    "calendarFor": "માટે કેલેન્ડર",
+    "activity": "પ્રવૃત્તિ",
+    "date": "તારીખ / સમયગાળો",
+    "notes": "નોંધો"
+  },
   "chat": {
     "title": "એગ્રિવિઝન સહાયક",
     "placeholder": "એક પ્રશ્ન પૂછો અથવા માઇકનો ઉપયોગ કરો...",
