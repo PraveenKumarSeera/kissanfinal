@@ -40,6 +40,7 @@
     "soilAnalysis": "മണ്ണ് വിശകലനം",
     "seedFertilizerRecommender": "വിത്തും വളവും ശുപാർശ ചെയ്യുന്നയാൾ",
     "cropCalendar": "വിള കലണ്ടർ",
+    "schemeSuggester": "പദ്ധതി ശുപാർശകൻ",
     "heatSafety": "ചൂട് സുരക്ഷ",
     "healthChecker": "ആരോഗ്യ പരിശോധന",
     "financialAdvisor": "സാമ്പത്തിക ഉപദേഷ്ടാവ്",
@@ -142,6 +143,37 @@
     "activity": "പ്രവർത്തനം",
     "date": "തീയതി / കാലയളവ്",
     "notes": "കുറിപ്പുകൾ"
+  },
+  "schemeSuggester": {
+    "title": "സ്മാർട്ട് പദ്ധതി ശുപാർശകൻ",
+    "description": "നിങ്ങളുടെ ഫാമിന്റെ വിശദാംശങ്ങളെ അടിസ്ഥാനമാക്കി നിങ്ങൾക്കായി ശരിയായ സർക്കാർ പദ്ധതികൾ കണ്ടെത്തുക.",
+    "cropTypeLabel": "വിള തരം(കൾ) (ഓപ്ഷണൽ)",
+    "cropTypePlaceholder": "ഉദാഹരണത്തിന്, ഗോതമ്പ്, കരിമ്പ്",
+    "farmSizeLabel": "ഫാം വലുപ്പം",
+    "farmSizePlaceholder": "ഉദാഹരണത്തിന്, 5 ഏക്കർ",
+    "irrigationTypeLabel": "ജലസേചന തരം",
+    "irrigationTypePlaceholder": "ഒരു ജലസേചന തരം തിരഞ്ഞെടുക്കുക",
+    "irrigationTypes": {
+      "drip": "ഡ്രിപ്പ്",
+      "sprinkler": "സ്പ്രിംഗ്ലർ",
+      "manual": "മാനുവൽ/വെള്ളപ്പൊക്കം"
+    },
+    "purposeLabel": "ഉദ്ദേശ്യം",
+    "purposePlaceholder": "നിങ്ങളുടെ പ്രാഥമിക ആവശ്യം തിരഞ്ഞെടുക്കുക",
+    "purposes": {
+      "loan": "വായ്പ",
+      "subsidy": "സബ്സിഡി",
+      "insurance": "ഇൻഷുറൻസ്",
+      "machinery": "യന്ത്രസാമഗ്രികൾ"
+    },
+    "findSchemes": "പദ്ധതികൾ കണ്ടെത്തുക",
+    "findingSchemes": "പദ്ധതികൾ കണ്ടെത്തുന്നു...",
+    "suggestedSchemes": "ശുപാർശ ചെയ്യുന്ന പദ്ധതികൾ",
+    "schemeName": "പദ്ധതിയുടെ പേര്",
+    "benefits": "പ്രയോജനങ്ങൾ",
+    "eligibility": "യോഗ്യത",
+    "howToApply": "എങ്ങനെ അപേക്ഷിക്കാം",
+    "applicationLink": "ഔദ്യോഗിക ലിങ്ക് / ഹെൽപ്പ് ലൈൻ"
   },
   "chat": {
     "title": "അഗ്രിവിഷൻ അസിസ്റ്റന്റ്",

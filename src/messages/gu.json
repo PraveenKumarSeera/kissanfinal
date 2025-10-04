@@ -40,6 +40,7 @@
     "soilAnalysis": "માટીનું વિશ્લેષણ",
     "seedFertilizerRecommender": "બીજ અને ખાતર ભલામણકર્તા",
     "cropCalendar": "પાક કેલેન્ડર",
+    "schemeSuggester": "યોજના સૂચક",
     "heatSafety": "ગરમીથી સુરક્ષા",
     "healthChecker": "આરોગ્ય તપાસનાર",
     "financialAdvisor": "નાણાકીય સલાહકાર",
@@ -96,7 +97,7 @@
   },
   "seedFertilizerRecommender": {
     "title": "બીજ અને ખાતર ભલામણકર્તા",
-    "description": "તમારી માટી અને આબોહવા માટે શ્રેષ્ઠ બીજ અને ખાતરો શોધો.",
+    "description": "તમારી માટી અને ਆબોહવા માટે શ્રેષ્ઠ બીજ અને ખાતરો શોધો.",
     "cropLabel": "પાક (વૈકલ્પિક)",
     "cropPlaceholder": "દા.ત., ચોખા, ઘઉં",
     "seedRecommendations": "બીજ ભલામણો",
@@ -139,9 +140,40 @@
     "generateButton": "કેલેન્ડર બનાવો",
     "generating": "બનાવી રહ્યું છે...",
     "calendarFor": "માટે કેલેન્ડર",
-    "activity": "પ્રવૃત્તિ",
+    "activity": "પ્રવૃત્τι",
     "date": "તારીખ / સમયગાળો",
     "notes": "નોંધો"
+  },
+  "schemeSuggester": {
+    "title": "સ્માર્ટ યોજના સૂચક",
+    "description": "તમારી ખેતીની વિગતોના આધારે તમારા માટે યોગ્ય સરકારી યોજનાઓ શોધો.",
+    "cropTypeLabel": "પાકનો પ્રકાર (વૈકલ્પિક)",
+    "cropTypePlaceholder": "દા.ત., ઘઉં, શેરડી",
+    "farmSizeLabel": "ખેતરનું કદ",
+    "farmSizePlaceholder": "દા.ત., 5 એકર",
+    "irrigationTypeLabel": "સિંચાઈનો પ્રકાર",
+    "irrigationTypePlaceholder": "સિંચાઈનો પ્રકાર પસંદ કરો",
+    "irrigationTypes": {
+      "drip": "ટપક",
+      "sprinkler": "ફુવારો",
+      "manual": "મેન્યુઅલ/પૂર"
+    },
+    "purposeLabel": "હેતુ",
+    "purposePlaceholder": "તમારી પ્રાથમિક જરૂરિયાત પસંદ કરો",
+    "purposes": {
+      "loan": "લોન",
+      "subsidy": "સબસિડી",
+      "insurance": "વીમો",
+      "machinery": "મશીનરી"
+    },
+    "findSchemes": "યોજનાઓ શોધો",
+    "findingSchemes": "યોજનાઓ શોધી રહ્યું છે...",
+    "suggestedSchemes": "સૂચવેલ યોજનાઓ",
+    "schemeName": "યોજનાનું નામ",
+    "benefits": "લાભો",
+    "eligibility": "પાત્રતા",
+    "howToApply": "કેવી રીતે અરજી કરવી",
+    "applicationLink": "સત્તાવાર લિંક / હેલ્પલાઇન"
   },
   "chat": {
     "title": "એગ્રિવિઝન સહાયક",

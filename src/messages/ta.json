@@ -40,6 +40,7 @@
     "soilAnalysis": "மண் பகுப்பாய்வு",
     "seedFertilizerRecommender": "விதை மற்றும் உர பரிந்துரையாளர்",
     "cropCalendar": "பயிர் நாட்காட்டி",
+    "schemeSuggester": "திட்ட பரிந்துரையாளர்",
     "heatSafety": "வெப்ப பாதுகாப்பு",
     "healthChecker": "சுகாதார சரிபார்ப்பு",
     "financialAdvisor": "நிதி ஆலோசகர்",
@@ -142,6 +143,37 @@
     "activity": "செயல்பாடு",
     "date": "தேதி / காலம்",
     "notes": "குறிப்புகள்"
+  },
+  "schemeSuggester": {
+    "title": "ஸ்மார்ட் திட்ட பரிந்துரையாளர்",
+    "description": "உங்கள் பண்ணையின் விவரங்களின் அடிப்படையில் உங்களுக்கான சரியான அரசாங்கத் திட்டங்களைக் கண்டறியவும்.",
+    "cropTypeLabel": "பயிர் வகை(கள்) (விருப்பத்தேர்வு)",
+    "cropTypePlaceholder": "எ.கா., கோதுமை, கரும்பு",
+    "farmSizeLabel": "பண்ணை அளவு",
+    "farmSizePlaceholder": "எ.கா., 5 ஏக்கர்",
+    "irrigationTypeLabel": "நீர்ப்பாசன வகை",
+    "irrigationTypePlaceholder": "ஒரு நீர்ப்பாசன வகையைத் தேர்ந்தெடுக்கவும்",
+    "irrigationTypes": {
+      "drip": "சொட்டு நீர்",
+      "sprinkler": "தெளிப்பான்",
+      "manual": "கையேடு/வெள்ளம்"
+    },
+    "purposeLabel": "நோக்கம்",
+    "purposePlaceholder": "உங்கள் முதன்மைத் தேவையைத் தேர்ந்தெடுக்கவும்",
+    "purposes": {
+      "loan": "கடன்",
+      "subsidy": "மானியம்",
+      "insurance": "காப்பீடு",
+      "machinery": "இயந்திரங்கள்"
+    },
+    "findSchemes": "திட்டங்களைக் கண்டறியவும்",
+    "findingSchemes": "திட்டங்களைக் கண்டறிகிறது...",
+    "suggestedSchemes": "பரிந்துரைக்கப்பட்ட திட்டங்கள்",
+    "schemeName": "திட்டத்தின் பெயர்",
+    "benefits": "நன்மைகள்",
+    "eligibility": "தகுதி",
+    "howToApply": "விண்ணப்பிப்பது எப்படி",
+    "applicationLink": "அதிகாரப்பூர்வ இணைப்பு / உதவி எண்"
   },
   "chat": {
     "title": "அக்ரிவிஷன் உதவியாளர்",

@@ -40,6 +40,7 @@
     "soilAnalysis": "Soil Analysis",
     "seedFertilizerRecommender": "Seed & Fertilizer Recommender",
     "cropCalendar": "Crop Calendar",
+    "schemeSuggester": "Scheme Suggester",
     "heatSafety": "Heat Safety",
     "healthChecker": "Health Checker",
     "financialAdvisor": "Financial Advisor",
@@ -142,6 +143,37 @@
     "activity": "Activity",
     "date": "Date / Period",
     "notes": "Notes"
+  },
+  "schemeSuggester": {
+    "title": "Smart Scheme Suggester",
+    "description": "Find the right government schemes for you based on your farm's details.",
+    "cropTypeLabel": "Crop Type(s) (Optional)",
+    "cropTypePlaceholder": "e.g., Wheat, Sugarcane",
+    "farmSizeLabel": "Farm Size",
+    "farmSizePlaceholder": "e.g., 5 acres",
+    "irrigationTypeLabel": "Irrigation Type",
+    "irrigationTypePlaceholder": "Select an irrigation type",
+    "irrigationTypes": {
+      "drip": "Drip",
+      "sprinkler": "Sprinkler",
+      "manual": "Manual/Flood"
+    },
+    "purposeLabel": "Purpose",
+    "purposePlaceholder": "Select your primary need",
+    "purposes": {
+      "loan": "Loan",
+      "subsidy": "Subsidy",
+      "insurance": "Insurance",
+      "machinery": "Machinery"
+    },
+    "findSchemes": "Find Schemes",
+    "findingSchemes": "Finding Schemes...",
+    "suggestedSchemes": "Suggested Schemes",
+    "schemeName": "Scheme Name",
+    "benefits": "Benefits",
+    "eligibility": "Eligibility",
+    "howToApply": "How to Apply",
+    "applicationLink": "Official Link / Helpline"
   },
   "chat": {
     "title": "AgriVision Assistant",

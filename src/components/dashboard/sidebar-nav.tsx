@@ -89,6 +89,11 @@ export function SidebarNav() {
           icon: Store,
         },
         {
+          title: t('sidebar.schemeSuggester'),
+          href: '/scheme-suggester',
+          icon: Landmark,
+        },
+        {
           title: t('sidebar.communityHub'),
           href: '/community',
           icon: CircleHelp,

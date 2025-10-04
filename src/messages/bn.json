@@ -40,6 +40,7 @@
     "soilAnalysis": "মাটি বিশ্লেষণ",
     "seedFertilizerRecommender": "বীজ ও সার সুপারিশকারী",
     "cropCalendar": "ফসল ক্যালেন্ডার",
+    "schemeSuggester": "প্রকল্প পরামর্শক",
     "heatSafety": "তাপ নিরাপত্তা",
     "healthChecker": "স্বাস্থ্য পরীক্ষক",
     "financialAdvisor": "আর্থিক উপদেষ্টা",
@@ -143,10 +144,41 @@
     "date": "তারিখ / সময়কাল",
     "notes": "নোট"
   },
+  "schemeSuggester": {
+    "title": "স্মার্ট প্রকল্প পরামর্শক",
+    "description": "আপনার খামারের বিবরণের ভিত্তিতে আপনার জন্য সঠিক সরকারি প্রকল্পগুলি খুঁজুন।",
+    "cropTypeLabel": "ফসলের প্রকার(গুলি) (ঐচ্ছিক)",
+    "cropTypePlaceholder": "যেমন, গম, আখ",
+    "farmSizeLabel": "খামারের আকার",
+    "farmSizePlaceholder": "যেমন, 5 একর",
+    "irrigationTypeLabel": "সেচের ধরন",
+    "irrigationTypePlaceholder": "একটি সেচ প্রকার নির্বাচন করুন",
+    "irrigationTypes": {
+      "drip": "ড্রিপ",
+      "sprinkler": "স্প্রিংকলার",
+      "manual": "ম্যানুয়াল/বন্যা"
+    },
+    "purposeLabel": "উদ্দেশ্য",
+    "purposePlaceholder": "আপনার প্রাথমিক প্রয়োজন নির্বাচন করুন",
+    "purposes": {
+      "loan": "ঋণ",
+      "subsidy": "ভর্তুকি",
+      "insurance": "বীমা",
+      "machinery": "যন্ত্রপাতি"
+    },
+    "findSchemes": "প্রকল্প খুঁজুন",
+    "findingSchemes": "প্রকল্প খোঁজা হচ্ছে...",
+    "suggestedSchemes": "প্রস্তাবিত প্রকল্পসমূহ",
+    "schemeName": "প্রকল্পের নাম",
+    "benefits": "সুবিধা",
+    "eligibility": "যোগ্যতা",
+    "howToApply": "কিভাবে আবেদন করবেন",
+    "applicationLink": "অফিসিয়াল লিঙ্ক / हेल्पलाइन"
+  },
   "chat": {
     "title": "এগ্রিভিশন सहायक",
-    "placeholder": "একটি প্রশ্ন জিজ্ঞাসা করুন বা মাইক ব্যবহার করুন...",
-    "listening": "শোনা হচ্ছে..."
+    "placeholder": "একটি প্রশ্ন জিজ্ঞাসা করুন বা মাইک ব্যবহার করুন...",
+    "listening": "שומע..."
   },
   "userNav": {
     "profile": "প্রোফাইল",

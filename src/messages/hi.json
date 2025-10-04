@@ -40,6 +40,7 @@
     "soilAnalysis": "मिट्टी विश्लेषण",
     "seedFertilizerRecommender": "बीज और उर्वरक सिफारिशकर्ता",
     "cropCalendar": "फसल कैलेंडर",
+    "schemeSuggester": "योजना सुझावक",
     "heatSafety": "गर्मी से सुरक्षा",
     "healthChecker": "स्वास्थ्य जांच",
     "financialAdvisor": "वित्तीय सलाहकार",
@@ -142,6 +143,37 @@
     "activity": "गतिविधि",
     "date": "तिथि / अवधि",
     "notes": "टिप्पणियाँ"
+  },
+  "schemeSuggester": {
+    "title": "स्मार्ट योजना सुझावक",
+    "description": "अपने खेत के विवरण के आधार पर आपके लिए सही सरकारी योजनाएं खोजें।",
+    "cropTypeLabel": "फसल का प्रकार (वैकल्पिक)",
+    "cropTypePlaceholder": "जैसे, गेहूं, गन्ना",
+    "farmSizeLabel": "खेत का आकार",
+    "farmSizePlaceholder": "जैसे, 5 एकड़",
+    "irrigationTypeLabel": "सिंचाई का प्रकार",
+    "irrigationTypePlaceholder": "एक सिंचाई प्रकार चुनें",
+    "irrigationTypes": {
+      "drip": "ड्रिप",
+      "sprinkler": "स्प्रिंकलर",
+      "manual": "मैनुअल/बाढ़"
+    },
+    "purposeLabel": "उद्देश्य",
+    "purposePlaceholder": "अपनी प्राथमिक आवश्यकता चुनें",
+    "purposes": {
+      "loan": "ऋण",
+      "subsidy": "सब्सिडी",
+      "insurance": "बीमा",
+      "machinery": "मशीनरी"
+    },
+    "findSchemes": "योजनाएं खोजें",
+    "findingSchemes": "योजनाएं खोजी जा रही हैं...",
+    "suggestedSchemes": "सुझाई गई योजनाएं",
+    "schemeName": "योजना का नाम",
+    "benefits": "लाभ",
+    "eligibility": "पात्रता",
+    "howToApply": "आवेदन कैसे करें",
+    "applicationLink": "आधिकारिक लिंक / हेल्पलाइन"
   },
   "chat": {
     "title": "एग्रीविज़न सहायक",

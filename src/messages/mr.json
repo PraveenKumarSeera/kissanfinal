@@ -40,6 +40,7 @@
     "soilAnalysis": "माती विश्लेषण",
     "seedFertilizerRecommender": "बियाणे आणि खत शिफारसकर्ता",
     "cropCalendar": "पीक कॅलेंडर",
+    "schemeSuggester": "योजना सूचक",
     "heatSafety": "उष्णता सुरक्षा",
     "healthChecker": "आरोग्य तपासणी",
     "financialAdvisor": "आर्थिक सल्लागार",
@@ -142,6 +143,37 @@
     "activity": "क्रियाकलाप",
     "date": "तारीख / कालावधी",
     "notes": "टिपा"
+  },
+  "schemeSuggester": {
+    "title": "स्मार्ट योजना सूचक",
+    "description": "आपल्या शेतीच्या तपशिलांवर आधारित आपल्यासाठी योग्य सरकारी योजना शोधा.",
+    "cropTypeLabel": "पिकाचा प्रकार (पर्यायी)",
+    "cropTypePlaceholder": "उदा. गहू, ऊस",
+    "farmSizeLabel": "शेतीचा आकार",
+    "farmSizePlaceholder": "उदा. 5 एकर",
+    "irrigationTypeLabel": "सिंचनाचा प्रकार",
+    "irrigationTypePlaceholder": "एक सिंचन प्रकार निवडा",
+    "irrigationTypes": {
+      "drip": "ठिबक",
+      "sprinkler": "तुषार",
+      "manual": "पारंपारिक/प्रवाही"
+    },
+    "purposeLabel": "उद्देश",
+    "purposePlaceholder": "तुमची प्राथमिक गरज निवडा",
+    "purposes": {
+      "loan": "कर्ज",
+      "subsidy": "अनुदान",
+      "insurance": "विमा",
+      "machinery": "यंत्रसामग्री"
+    },
+    "findSchemes": "योजना शोधा",
+    "findingSchemes": "योजना शोधत आहे...",
+    "suggestedSchemes": "सुचवलेल्या योजना",
+    "schemeName": "योजनेचे नाव",
+    "benefits": "फायदे",
+    "eligibility": "पात्रता",
+    "howToApply": "अर्ज कसा करावा",
+    "applicationLink": "अधिकृत लिंक / हेल्पलाइन"
   },
   "chat": {
     "title": "अ‍ॅग्रीव्हिजन सहाय्यक",

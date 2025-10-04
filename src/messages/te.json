@@ -40,6 +40,7 @@
     "soilAnalysis": "నేల విశ్లేషణ",
     "seedFertilizerRecommender": "విత్తన & ఎరువుల సిఫార్సుదారు",
     "cropCalendar": "పంట క్యాలెండర్",
+    "schemeSuggester": "పథకం సూచించేవాడు",
     "heatSafety": "వేడి భద్రత",
     "healthChecker": "ఆరోగ్య తనిఖీ",
     "financialAdvisor": "ఆర్థిక సలహాదారు",
@@ -142,6 +143,37 @@
     "activity": "కార్యకలాపం",
     "date": "తేదీ / కాలం",
     "notes": "గమనికలు"
+  },
+  "schemeSuggester": {
+    "title": "స్మార్ట్ పథకం సూచించేవాడు",
+    "description": "మీ వ్యవసాయ వివరాల ఆధారంగా మీకు సరైన ప్రభుత్వ పథకాలను కనుగొనండి.",
+    "cropTypeLabel": "పంట రకం(లు) (ఐచ్ఛికం)",
+    "cropTypePlaceholder": "ఉదా., గోధుమ, చెరకు",
+    "farmSizeLabel": "వ్యవసాయ క్షేత్రం పరిమాణం",
+    "farmSizePlaceholder": "ఉదా., 5 ఎకరాలు",
+    "irrigationTypeLabel": "నీటిపారుదల రకం",
+    "irrigationTypePlaceholder": "ఒక నీటిపారుదల రకాన్ని ఎంచుకోండి",
+    "irrigationTypes": {
+      "drip": "డ్రిప్",
+      "sprinkler": "స్ప్రింక్లర్",
+      "manual": "మాన్యువల్/వరద"
+    },
+    "purposeLabel": "ప్రయోజనం",
+    "purposePlaceholder": "మీ ప్రాథమిక అవసరాన్ని ఎంచుకోండి",
+    "purposes": {
+      "loan": "రుణం",
+      "subsidy": "సబ్సిడీ",
+      "insurance": "భీమా",
+      "machinery": "యంత్రాంగం"
+    },
+    "findSchemes": "పథకాలను కనుగొనండి",
+    "findingSchemes": "పథకాలను కనుగొంటోంది...",
+    "suggestedSchemes": "సూచించిన పథకాలు",
+    "schemeName": "పథకం పేరు",
+    "benefits": "ప్రయోజనాలు",
+    "eligibility": "అర్హత",
+    "howToApply": "ఎలా దరఖాస్తు చేయాలి",
+    "applicationLink": "అధికారిక లింక్ / హెల్ప్‌లైన్"
   },
   "chat": {
     "title": "అగ్రివిజన్ సహాయకుడు",

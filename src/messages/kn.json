@@ -40,6 +40,7 @@
     "soilAnalysis": "ಮಣ್ಣಿನ ವಿಶ್ಲೇಷಣೆ",
     "seedFertilizerRecommender": "ಬೀಜ ಮತ್ತು ಗೊಬ್ಬರ ಶಿಫಾರಸುಗಾರ",
     "cropCalendar": "ಬೆಳೆ ಕ್ಯಾಲೆಂಡರ್",
+    "schemeSuggester": "ಯೋಜನೆ ಸೂಚಕ",
     "heatSafety": "ಶಾಖ ಸುರಕ್ಷತೆ",
     "healthChecker": "ಆರೋಗ್ಯ ಪರೀಕ್ಷಕ",
     "financialAdvisor": "ಹಣಕಾಸು ಸಲಹೆಗಾರ",
@@ -143,6 +144,37 @@
     "date": "ದಿನಾಂಕ / ಅವಧಿ",
     "notes": "ಟಿಪ್ಪಣಿಗಳು"
   },
+  "schemeSuggester": {
+    "title": "ಸ್ಮಾರ್ಟ್ ಯೋಜನೆ ಸೂಚಕ",
+    "description": "ನಿಮ್ಮ ಫಾರ್ಮ್‌ನ ವಿವರಗಳ ಆಧಾರದ ಮೇಲೆ ನಿಮಗಾಗಿ ಸರಿಯಾದ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಿ.",
+    "cropTypeLabel": "ಬೆಳೆ ಪ್ರಕಾರ(ಗಳು) (ಐಚ್ಛಿಕ)",
+    "cropTypePlaceholder": "ಉದಾ., ಗೋಧಿ, ಕಬ್ಬು",
+    "farmSizeLabel": "ಫಾರ್ಮ್ ಗಾತ್ರ",
+    "farmSizePlaceholder": "ಉದಾ., 5 ಎಕರೆ",
+    "irrigationTypeLabel": "ನೀರಾವರಿ ಪ್ರಕಾರ",
+    "irrigationTypePlaceholder": "ನೀರಾವರಿ ಪ್ರಕಾರವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "irrigationTypes": {
+      "drip": "ಹನಿ",
+      "sprinkler": "ಸಿಂಪರಿಕೆ",
+      "manual": "ಕೈಪಿಡಿ/ಪ್ರವಾಹ"
+    },
+    "purposeLabel": "ಉದ್ದೇಶ",
+    "purposePlaceholder": "ನಿಮ್ಮ ಪ್ರಾಥಮಿಕ ಅಗತ್ಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "purposes": {
+      "loan": "ಸಾಲ",
+      "subsidy": "ಸಬ್ಸಿಡಿ",
+      "insurance": "ವಿಮೆ",
+      "machinery": "ಯಂತ್ರೋಪಕರಣ"
+    },
+    "findSchemes": "ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಿ",
+    "findingSchemes": "ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಲಾಗುತ್ತಿದೆ...",
+    "suggestedSchemes": "ಸೂಚಿಸಲಾದ ಯೋಜನೆಗಳು",
+    "schemeName": "ಯೋಜನೆ ಹೆಸರು",
+    "benefits": "ಪ್ರಯೋಜನಗಳು",
+    "eligibility": "ಅರ್ಹತೆ",
+    "howToApply": "ಅನ್ವಯಿಸುವುದು ಹೇಗೆ",
+    "applicationLink": "ಅಧಿಕೃತ ಲಿಂಕ್ / ಸಹಾಯವಾಣಿ"
+  },
   "chat": {
     "title": "ಅಗ್ರಿವಿಷನ್ ಸಹಾಯಕ",
     "placeholder": "ಒಂದು ಪ್ರಶ್ನೆ ಕೇಳಿ ಅಥವಾ ಮೈಕ್ ಬಳಸಿ...",
@@ -152,7 +184,7 @@
     "profile": "ಪ್ರೊಫೈಲ್",
     "billing": "ಬಿಲ್ಲಿಂಗ್",
     "settings": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
-    "logout": "ಲಾಗ್ ಔಟ್"
+    "logout": "ಲಾಗ್ ಔట్"
   },
   "general": {
     "error": "ಒಂದು ದೋಷ ಸಂಭವಿಸಿದೆ",
