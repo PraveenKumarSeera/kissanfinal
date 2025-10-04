@@ -188,6 +188,7 @@
     "schemeName": "योजनेचे नाव",
     "benefits": "फायदे",
     "eligibility": "पात्रता",
+    "requiredDocuments": "आवश्यक कागदपत्रे",
     "howToApply": "अर्ज कसा करावा",
     "applicationLink": "अधिकृत लिंक / हेल्पलाइन"
   },
@@ -208,5 +209,3 @@
     "readAloud": "मोठ्याने वाचा"
   }
 }
-
-    

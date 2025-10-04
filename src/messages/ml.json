@@ -188,6 +188,7 @@
     "schemeName": "പദ്ധതിയുടെ പേര്",
     "benefits": "പ്രയോജനങ്ങൾ",
     "eligibility": "യോഗ്യത",
+    "requiredDocuments": "ആവശ്യമായ രേഖകൾ",
     "howToApply": "എങ്ങനെ അപേക്ഷിക്കാം",
     "applicationLink": "ഔദ്യോഗിക ലിങ്ക് / ഹെൽപ്പ് ലൈൻ"
   },
@@ -208,5 +209,3 @@
     "readAloud": "ഉറക്കെ വായിക്കുക"
   }
 }
-
-    

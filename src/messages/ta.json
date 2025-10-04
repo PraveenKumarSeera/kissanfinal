@@ -134,7 +134,7 @@
     "quantityLabel": "அளவு",
     "quantityPlaceholder": "எ.கா., 50 கிலோ",
     "priceLabel": "விலை",
-    "pricePlaceholder": "எ.கா., ₹30 প্রতি கிலோ",
+    "pricePlaceholder": "எ.கா., ₹30 प्रति கிலோ",
     "locationLabel": "இருப்பிடம்",
     "locationPlaceholder": "எ.கா., நாசிக், மகாராஷ்டிரா",
     "qualityLabel": "தர விவரங்கள்",
@@ -187,6 +187,7 @@
     "schemeName": "திட்டத்தின் பெயர்",
     "benefits": "நன்மைகள்",
     "eligibility": "தகுதி",
+    "requiredDocuments": "தேவையான ஆவணங்கள்",
     "howToApply": "விண்ணப்பிப்பது எப்படி",
     "applicationLink": "அதிகாரப்பூர்வ இணைப்பு / உதவி எண்"
   },

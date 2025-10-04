@@ -26,6 +26,7 @@ const SchemeSchema = z.object({
     benefits: z.string().describe('The key benefits provided by the scheme.'),
     howToApply: z.string().describe('A brief guide on how to apply for the scheme.'),
     applicationLink: z.string().optional().describe('The official URL or helpline number for the application.'),
+    requiredDocuments: z.array(z.string()).describe('A list of documents required to apply for the scheme.'),
 });
 
 const SuggestGovernmentSchemesOutputSchema = z.object({
@@ -52,7 +53,7 @@ Farm Size: {{{farmSize}}}
 Irrigation Type: {{{irrigationType}}}
 Purpose: {{{purpose}}}
 
-For each recommended scheme, provide the scheme name, eligibility criteria, key benefits, how to apply, and an official application link or helpline number if available.
+For each recommended scheme, provide the scheme name, eligibility criteria, key benefits, a list of required documents, how to apply, and an official application link or helpline number if available.
 `,
 });
 

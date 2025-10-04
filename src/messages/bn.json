@@ -135,7 +135,7 @@
     "quantityLabel": "পরিมาณ",
     "quantityPlaceholder": "যেমন, 50 কেজি",
     "priceLabel": "দাম",
-    "pricePlaceholder": "যেমন, ₹30 प्रति কেজি",
+    "pricePlaceholder": "যেমন, ₹30 প্রতি কেজি",
     "locationLabel": "অবস্থান",
     "locationPlaceholder": "যেমন, নাসিক, মহারাষ্ট্র",
     "qualityLabel": "ഗുണനിലവാര ವಿವರಗಳು",
@@ -188,6 +188,7 @@
     "schemeName": "প্রকল্পের নাম",
     "benefits": "সুবিধা",
     "eligibility": "যোগ্যতা",
+    "requiredDocuments": "প্রয়োজনীয় নথি",
     "howToApply": "কিভাবে আবেদন করবেন",
     "applicationLink": "অফিসিয়াল লিঙ্ক / हेल्पलाइन"
   },
@@ -208,5 +209,3 @@
     "readAloud": "জোরে পড়ুন"
   }
 }
-
-    

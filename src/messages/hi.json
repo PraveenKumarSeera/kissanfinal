@@ -187,6 +187,7 @@
     "schemeName": "योजना का नाम",
     "benefits": "लाभ",
     "eligibility": "पात्रता",
+    "requiredDocuments": "आवश्यक दस्तावेज़",
     "howToApply": "आवेदन कैसे करें",
     "applicationLink": "आधिकारिक लिंक / हेल्पलाइन"
   },

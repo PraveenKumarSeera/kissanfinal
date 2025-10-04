@@ -188,6 +188,7 @@
     "schemeName": "ಯೋಜನೆ ಹೆಸರು",
     "benefits": "ಪ್ರಯೋಜನಗಳು",
     "eligibility": "ಅರ್ಹತೆ",
+    "requiredDocuments": "ಅಗತ್ಯ ದಾಖಲೆಗಳು",
     "howToApply": "ಅನ್ವಯಿಸುವುದು ಹೇಗೆ",
     "applicationLink": "ಅಧಿಕೃತ ಲಿಂಕ್ / ಸಹಾಯವಾಣಿ"
   },
@@ -208,5 +209,3 @@
     "readAloud": "ಗಟ್ಟಿಯಾಗಿ ಓದಿ"
   }
 }
-
-    

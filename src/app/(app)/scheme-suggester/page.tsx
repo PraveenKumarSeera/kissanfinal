@@ -8,7 +8,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle, CardFooter }
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { ReadAloudButton } from "@/components/read-aloud-button";
-import { Loader2, Landmark, Info, Link as LinkIcon, Hand } from 'lucide-react';
+import { Loader2, Landmark, Info, Link as LinkIcon, Hand, Files } from 'lucide-react';
 import Link from "next/link";
 import { useEffect, useState, useMemo } from "react";
 import { useToast } from "@/hooks/use-toast";
@@ -66,7 +66,7 @@ export default function SchemeSuggesterPage() {
     
     const fullResultText = useMemo(() => {
         if (!result) return '';
-        return result.schemes.map(s => `${t('schemeSuggester.schemeName')}: ${s.schemeName}. ${t('schemeSuggester.eligibility')}: ${s.eligibility}. ${t('schemeSuggester.benefits')}: ${s.benefits}. ${t('schemeSuggester.howToApply')}: ${s.howToApply}.`).join('. ');
+        return result.schemes.map(s => `${t('schemeSuggester.schemeName')}: ${s.schemeName}. ${t('schemeSuggester.benefits')}: ${s.benefits}. ${t('schemeSuggester.eligibility')}: ${s.eligibility}. ${t('schemeSuggester.requiredDocuments')}: ${s.requiredDocuments.join(', ')}. ${t('schemeSuggester.howToApply')}: ${s.howToApply}.`).join('. ');
     }, [result, t]);
 
     const irrigationTypes = [t('schemeSuggester.irrigationTypes.drip'), t('schemeSuggester.irrigationTypes.sprinkler'), t('schemeSuggester.irrigationTypes.manual')];
@@ -149,6 +149,12 @@ export default function SchemeSuggesterPage() {
                                          <div className="space-y-1">
                                             <h4 className="font-semibold">{t('schemeSuggester.eligibility')}</h4>
                                             <p className="text-muted-foreground">{scheme.eligibility}</p>
+                                        </div>
+                                        <div className="space-y-1">
+                                            <h4 className="font-semibold flex items-center gap-2"><Files className="w-4 h-4" />{t('schemeSuggester.requiredDocuments')}</h4>
+                                            <ul className="list-disc list-inside text-muted-foreground">
+                                                {scheme.requiredDocuments.map((doc, i) => <li key={i}>{doc}</li>)}
+                                            </ul>
                                         </div>
                                         <div className="space-y-1">
                                             <h4 className="font-semibold flex items-center gap-2"><Hand className="w-4 h-4"/>{t('schemeSuggester.howToApply')}</h4>

@@ -188,6 +188,7 @@
     "schemeName": "పథకం పేరు",
     "benefits": "ప్రయోజనాలు",
     "eligibility": "అర్హత",
+    "requiredDocuments": "అవసరమైన పత్రాలు",
     "howToApply": "ఎలా దరఖాస్తు చేయాలి",
     "applicationLink": "అధికారిక లింక్ / హెల్ప్‌లైన్"
   },
@@ -208,5 +209,3 @@
     "readAloud": "గట్టిగా చదవండి"
   }
 }
-
-    
