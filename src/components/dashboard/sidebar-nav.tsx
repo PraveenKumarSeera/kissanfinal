@@ -125,16 +125,17 @@ export function SidebarNav() {
                     <SidebarMenu>
                     {group.items.map((item) => (
                         <SidebarMenuItem key={item.href}>
-                            <Link href={item.disabled ? '#' : item.href} legacyBehavior passHref>
-                                <SidebarMenuButton
-                                    isActive={pathname === item.href}
-                                    className={cn(item.disabled && 'cursor-not-allowed opacity-50')}
-                                    tooltip={item.title}
-                                >
+                            <SidebarMenuButton
+                                asChild
+                                isActive={pathname === item.href}
+                                className={cn(item.disabled && 'cursor-not-allowed opacity-50')}
+                                tooltip={item.title}
+                            >
+                                <Link href={item.disabled ? '#' : item.href}>
                                     <item.icon className="h-4 w-4" />
                                     <span>{item.title}</span>
-                                </SidebarMenuButton>
-                            </Link>
+                                </Link>
+                            </SidebarMenuButton>
                         </SidebarMenuItem>
                     ))}
                     </SidebarMenu>
