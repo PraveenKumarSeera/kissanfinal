@@ -7,7 +7,7 @@ import { useLanguage } from '@/hooks/use-language';
 import { Button } from '@/components/ui/button';
 import { Volume2, Loader2, Play, Pause } from 'lucide-react';
 import { cn } from '@/lib/utils';
-import { useToast } from './hooks/use-toast';
+import { useToast } from '@/hooks/use-toast';
 
 interface ReadAloudButtonProps {
   text: string;
