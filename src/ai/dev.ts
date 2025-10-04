@@ -1,1 +1,9 @@
-// Flows will be imported for their side effects in this file.
+import { config } from 'dotenv';
+config();
+
+import '@/ai/flows/generate-produce-listing.ts';
+import '@/ai/flows/recommend-crops.ts';
+import '@/ai/flows/get-chat-response.ts';
+import '@/ai/flows/diagnose-plant-disease-from-image.ts';
+import '@/ai/flows/get-location-name.ts';
+import '@/ai/flows/analyze-soil-and-recommend-crops-from-image.ts';

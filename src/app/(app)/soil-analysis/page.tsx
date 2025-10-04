@@ -1,0 +1,131 @@
+"use client";
+
+import { analyzeSoilAndRecommendCropsFromImage, type AnalyzeSoilAndRecommendCropsFromImageOutput } from "@/ai/flows/analyze-soil-and-recommend-crops-from-image";
+import { useLanguage } from "@/hooks/use-language";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Loader2, UploadCloud, Sprout, FileScan } from 'lucide-react';
+import Image from "next/image";
+import { useState, useCallback } from "react";
+import { useDropzone } from 'react-dropzone';
+import { useToast } from "@/hooks/use-toast";
+
+export default function SoilAnalysisPage() {
+    const { t } = useLanguage();
+    const { toast } = useToast();
+    const [file, setFile] = useState<File | null>(null);
+    const [preview, setPreview] = useState<string | null>(null);
+    const [isLoading, setIsLoading] = useState(false);
+    const [result, setResult] = useState<AnalyzeSoilAndRecommendCropsFromImageOutput | null>(null);
+
+    const onDrop = useCallback((acceptedFiles: File[]) => {
+        if (acceptedFiles.length > 0) {
+            const selectedFile = acceptedFiles[0];
+            setFile(selectedFile);
+            setResult(null);
+            const reader = new FileReader();
+            reader.onloadend = () => {
+                setPreview(reader.result as string);
+            };
+            reader.readAsDataURL(selectedFile);
+        }
+    }, []);
+
+    const { getRootProps, getInputProps, isDragActive } = useDropzone({
+        onDrop,
+        accept: { 'image/png': ['.png'], 'image/jpeg': ['.jpg', '.jpeg'], 'image/webp': ['.webp'] },
+        multiple: false
+    });
+
+    const handleSubmit = async () => {
+        if (!file) return;
+        setIsLoading(true);
+        setResult(null);
+
+        const reader = new FileReader();
+        reader.readAsDataURL(file);
+        reader.onload = async () => {
+            const base64String = reader.result as string;
+            try {
+                const analysisResult = await analyzeSoilAndRecommendCropsFromImage({ soilPhotoDataUri: base64String });
+                setResult(analysisResult);
+            } catch (error) {
+                console.error("Error analyzing soil:", error);
+                toast({
+                    variant: "destructive",
+                    title: t('general.error'),
+                    description: t('general.tryAgain'),
+                });
+            } finally {
+                setIsLoading(false);
+            }
+        };
+        reader.onerror = (error) => {
+            console.error("Error reading file:", error);
+            setIsLoading(false);
+        };
+    };
+
+    return (
+        <div className="space-y-6">
+            <div>
+                <h1 className="text-3xl font-bold tracking-tight font-headline">{t('soilAnalysis.title')}</h1>
+                <p className="text-muted-foreground">{t('soilAnalysis.description')}</p>
+            </div>
+            
+            <Card>
+                 <CardContent className="p-6">
+                    <div {...getRootProps()} className={`border-2 border-dashed rounded-lg p-12 text-center cursor-pointer transition-colors ${isDragActive ? 'border-primary bg-primary/10' : 'hover:border-primary/50'}`}>
+                        <input {...getInputProps()} />
+                        <div className="flex flex-col items-center gap-2 text-muted-foreground">
+                            <UploadCloud className="h-12 w-12" />
+                            <p className="font-semibold">{t('soilAnalysis.uploadPrompt')}</p>
+                            <p className="text-sm">{t('soilAnalysis.supportedFiles')}</p>
+                        </div>
+                    </div>
+                </CardContent>
+            </Card>
+
+            {preview && (
+                 <Card>
+                    <CardContent className="p-6 grid md:grid-cols-2 gap-6 items-center">
+                        <div className="relative aspect-square w-full max-w-sm mx-auto rounded-lg overflow-hidden border">
+                             <Image src={preview} alt="Uploaded soil" layout="fill" objectFit="cover" />
+                        </div>
+                        <div className="space-y-4">
+                            <h3 className="font-semibold text-lg">Image Preview</h3>
+                             <Button onClick={handleSubmit} disabled={isLoading || !file}>
+                                {isLoading && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
+                                {isLoading ? t('soilAnalysis.analyzing') : "Analyze Soil"}
+                            </Button>
+                        </div>
+                    </CardContent>
+                 </Card>
+            )}
+
+            {result && (
+                <Card>
+                    <CardHeader>
+                        <CardTitle>{t('soilAnalysis.analysisResults')}</CardTitle>
+                    </CardHeader>
+                    <CardContent className="space-y-6">
+                        <div className="space-y-2">
+                             <h3 className="font-semibold flex items-center gap-2"><FileScan className="w-5 h-5" /> {t('soilAnalysis.soilType')}</h3>
+                             <p className="text-lg font-bold text-primary">{result.soilType}</p>
+                        </div>
+                         <div className="space-y-2">
+                             <h3 className="font-semibold flex items-center gap-2"><Sprout className="w-5 h-5" /> {t('soilAnalysis.recommendedCrops')}</h3>
+                            <div className="flex flex-wrap gap-2">
+                                {result.recommendedCrops.map((crop, index) => (
+                                    <div key={index} className="bg-primary/20 text-primary-foreground rounded-full px-3 py-1 text-sm font-medium">
+                                        {crop}
+                                    </div>
+                                ))}
+                            </div>
+                        </div>
+                    </CardContent>
+                </Card>
+            )}
+        </div>
+    );
+}

@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A vibrant green farm field under a clear blue sky.",
+      "imageUrl": "https://images.unsplash.com/photo-1451440063999-77a8b2960d2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmYXJtJTIwbGFuZHNjYXBlfGVufDB8fHx8MTc1OTU2MTY5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "farm landscape"
+    },
+    {
+      "id": "login-background",
+      "description": "Sunlight filtering through green leaves.",
+      "imageUrl": "https://images.unsplash.com/photo-1535663505464-81873dcdd303?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxncmVlbiUyMGxlYXZlc3xlbnwwfHx8fDE3NTk0NzkxNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green leaves"
+    },
+    {
+      "id": "crop-recommendation",
+      "description": "A farmer holding a variety of fresh vegetables.",
+      "imageUrl": "https://images.unsplash.com/photo-1631394058714-a8077aba2180?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmYXJtZXIlMjB2ZWdldGFibGVzfGVufDB8fHx8MTc1OTU2MTY5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "farmer vegetables"
+    },
+    {
+      "id": "disease-detection",
+      "description": "A close-up of a plant leaf with spots, indicating a possible disease.",
+      "imageUrl": "https://images.unsplash.com/photo-1758614307700-1e8ed56dd032?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwbGFudCUyMGRpc2Vhc2V8ZW58MHx8fHwxNzU5NDg3MDQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "plant disease"
+    },
+    {
+      "id": "soil-analysis",
+      "description": "A farmer holding a handful of rich, dark soil.",
+      "imageUrl": "https://images.unsplash.com/photo-1682804867220-6fb4a4d313de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmYXJtZXIlMjBzb2lsfGVufDB8fHx8MTc1OTU2MTY5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "farmer soil"
+    },
+    {
+      "id": "farmers-market",
+      "description": "A bustling farmers market stall with fresh produce.",
+      "imageUrl": "https://images.unsplash.com/photo-1591586116988-62fe65164f8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmYXJtZXJzJTIwbWFya2V0fGVufDB8fHx8MTc1OTQ2NzkxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "farmers market"
+    },
+    {
+      "id": "learning-hub-soil",
+      "description": "A video thumbnail for a lesson on soil health.",
+      "imageUrl": "https://images.unsplash.com/photo-1727880105497-ca3c8d9f05a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzb2lsJTIwaGVhbHRofGVufDB8fHx8MTc1OTU2MTY5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soil health"
+    },
+    {
+      "id": "learning-hub-pest",
+      "description": "A video thumbnail for a lesson on pest management.",
+      "imageUrl": "https://images.unsplash.com/photo-1680033352144-6122ab7494fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXN0JTIwbWFuYWdlbWVudHxlbnwwfHx8fDE3NTk1NjE2OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pest management"
+    },
+    {
+      "id": "learning-hub-irrigation",
+      "description": "A video thumbnail for a lesson on irrigation techniques.",
+      "imageUrl": "https://images.unsplash.com/photo-1692369584496-3216a88f94c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpcnJpZ2F0aW9uJTIwc3lzdGVtfGVufDB8fHx8MTc1OTQ5MTc5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "irrigation system"
+    },
+    {
+      "id": "photo-guide-good",
+      "description": "An example of a clear, well-lit photo of a plant leaf for analysis.",
+      "imageUrl": "https://images.unsplash.com/photo-1633106688840-aa0290e7a319?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjbGVhciUyMGxlYWZ8ZW58MHx8fHwxNzU5NTYxNjk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "clear leaf"
+    },
+    {
+      "id": "photo-guide-bad",
+      "description": "An example of a blurry, poorly-lit photo of a plant leaf.",
+      "imageUrl": "https://images.unsplash.com/photo-1677969382551-2c2d45a2deaf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxibHVycnklMjBsZWFmfGVufDB8fHx8MTc1OTU2MTY5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blurry leaf"
+    },
+    {
+      "id": "farmer-story",
+      "description": "A portrait of a smiling farmer.",
+      "imageUrl": "https://images.unsplash.com/photo-1715443973512-5bd3e7ce8cbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzbWlsaW5nJTIwZmFybWVyfGVufDB8fHx8MTc1OTQ4ODEyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smiling farmer"
+    },
+    {
+      "id": "agrivision-logo",
+      "description": "AgriVision logo",
+      "imageUrl": "https://images.unsplash.com/photo-1693666731851-993c9e760781?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsZWFmJTIwbG9nb3xlbnwwfHx8fDE3NTk1NjE2OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leaf logo"
+    }
+  ]
 }
