@@ -2,15 +2,15 @@
   "placeholderImages": [
     {
       "id": "hero",
-      "description": "A vibrant green farm field under a clear blue sky.",
-      "imageUrl": "https://images.unsplash.com/photo-1451440063999-77a8b2960d2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmYXJtJTIwbGFuZHNjYXBlfGVufDB8fHx8MTc1OTU2MTY5OHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "farm landscape"
+      "description": "A vibrant Indian farm with mustard fields in bloom under a clear blue sky.",
+      "imageUrl": "https://images.unsplash.com/photo-1615796216269-02c349d46f53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxJbmRpYW4lMjBmYXJtfGVufDB8fHx8MTcyMDczMTg0MHww&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "Indian farm"
     },
     {
       "id": "login-background",
-      "description": "Sunlight filtering through green leaves.",
-      "imageUrl": "https://images.unsplash.com/photo-1535663505464-81873dcdd303?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxncmVlbiUyMGxlYXZlc3xlbnwwfHx8fDE3NTk0NzkxNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "green leaves"
+      "description": "An Indian farmer smiling in a field.",
+      "imageUrl": "https://images.unsplash.com/photo-1620203534528-0a14b5aa94d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxJbmRpYW4lMjBmYXJtZXJ8ZW58MHx8fHwxNzIwNzMxODU1fDA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "Indian farmer"
     },
     {
       "id": "crop-recommendation",
@@ -32,9 +32,9 @@
     },
     {
       "id": "farmers-market",
-      "description": "A bustling farmers market stall with fresh produce.",
-      "imageUrl": "https://images.unsplash.com/photo-1591586116988-62fe65164f8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmYXJtZXJzJTIwbWFya2V0fGVufDB8fHx8MTc1OTQ2NzkxNHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "farmers market"
+      "description": "A bustling Indian vegetable market stall with fresh produce.",
+      "imageUrl": "https://images.unsplash.com/photo-1583513363336-2a19934c2079?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxJbmRpYW4lMjB2ZWdldGFibGUlMjBtYXJrZXR8ZW58MHx8fHwxNzIwNzMxOTE4fDA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "Indian market"
     },
     {
       "id": "learning-hub-soil",
@@ -68,9 +68,9 @@
     },
     {
       "id": "farmer-story",
-      "description": "A portrait of a smiling farmer.",
-      "imageUrl": "https://images.unsplash.com/photo-1715443973512-5bd3e7ce8cbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzbWlsaW5nJTIwZmFybWVyfGVufDB8fHx8MTc1OTQ4ODEyMXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "smiling farmer"
+      "description": "A portrait of a smiling Indian farmer.",
+      "imageUrl": "https://images.unsplash.com/photo-1507692049482-d1d8a4e2467d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbWlsaW5nJTIwSW5kaWFuJTIwZmFybWVyfGVufDB8fHx8MTcyMDczMTk3NHww&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "smiling Indian farmer"
     },
     {
       "id": "agrivision-logo",
