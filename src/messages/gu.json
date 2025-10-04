@@ -38,6 +38,7 @@
     "cropRecommendation": "પાકની ભલામણ",
     "diseaseDetection": "રોગની ઓળખ",
     "soilAnalysis": "માટીનું વિશ્લેષણ",
+    "seedFertilizerRecommender": "બીજ અને ખાતર ભલામણકર્તા",
     "cropCalendar": "પાક કેલેન્ડર",
     "heatSafety": "ગરમીથી સુરક્ષા",
     "healthChecker": "આરોગ્ય તપાસનાર",
@@ -92,6 +93,19 @@
     "analysisResults": "વિશ્લેષણ પરિણામો",
     "soilType": "ઓળખાયેલ માટીનો પ્રકાર",
     "recommendedCrops": "ભલામણ કરેલા પાક"
+  },
+  "seedFertilizerRecommender": {
+    "title": "બીજ અને ખાતર ભલામણકર્તા",
+    "description": "તમારી માટી અને આબોહવા માટે શ્રેષ્ઠ બીજ અને ખાતરો શોધો.",
+    "cropLabel": "પાક (વૈકલ્પિક)",
+    "cropPlaceholder": "દા.ત., ચોખા, ઘઉં",
+    "seedRecommendations": "બીજ ભલામણો",
+    "fertilizerRecommendations": "ખાતર ભલામણો",
+    "seed": "બીજ",
+    "fertilizer": "ખાતર",
+    "reasoning": "કારણ",
+    "application": "એપ્લિકેશન",
+    "disclaimer": "આ ભલામણો છે. સ્થાનિક કૃષિ નિષ્ણાતની સલાહ લો."
   },
   "farmersMarket": {
     "title": "ખેડૂત બજાર",

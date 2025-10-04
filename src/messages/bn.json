@@ -38,6 +38,7 @@
     "cropRecommendation": "ফসল সুপারিশ",
     "diseaseDetection": "রোগ সনাক্তকরণ",
     "soilAnalysis": "মাটি বিশ্লেষণ",
+    "seedFertilizerRecommender": "বীজ ও সার সুপারিশকারী",
     "cropCalendar": "ফসল ক্যালেন্ডার",
     "heatSafety": "তাপ নিরাপত্তা",
     "healthChecker": "স্বাস্থ্য পরীক্ষক",
@@ -92,6 +93,19 @@
     "analysisResults": "বিশ্লেষণের ফলাফল",
     "soilType": "শনাক্তকৃত মাটির ধরন",
     "recommendedCrops": "সুপারিশকৃত ফসল"
+  },
+  "seedFertilizerRecommender": {
+    "title": "বীজ ও সার সুপারিশকারী",
+    "description": "আপনার মাটি এবং জলবায়ুর জন্য সেরা বীজ এবং সার খুঁজুন।",
+    "cropLabel": "ফসল (ঐচ্ছিক)",
+    "cropPlaceholder": "যেমন, ধান, গম",
+    "seedRecommendations": "বীজ সুপারিশ",
+    "fertilizerRecommendations": "সার সুপারিশ",
+    "seed": "বীজ",
+    "fertilizer": "সার",
+    "reasoning": "কারণ",
+    "application": "প্রয়োগ",
+    "disclaimer": "এইগুলি সুপারিশ। স্থানীয় কৃষি বিশেষজ্ঞের সাথে পরামর্শ করুন।"
   },
   "farmersMarket": {
     "title": "কৃষক بازار",

@@ -38,6 +38,7 @@
     "cropRecommendation": "पीक शिफारस",
     "diseaseDetection": "रोग ओळख",
     "soilAnalysis": "माती विश्लेषण",
+    "seedFertilizerRecommender": "बियाणे आणि खत शिफारसकर्ता",
     "cropCalendar": "पीक कॅलेंडर",
     "heatSafety": "उष्णता सुरक्षा",
     "healthChecker": "आरोग्य तपासणी",
@@ -92,6 +93,19 @@
     "analysisResults": "विश्लेषण परिणाम",
     "soilType": "ओळखलेला मातीचा प्रकार",
     "recommendedCrops": "शिफारस केलेली पिके"
+  },
+  "seedFertilizerRecommender": {
+    "title": "बियाणे आणि खत शिफारसकर्ता",
+    "description": "आपल्या माती आणि हवामानासाठी सर्वोत्तम बियाणे आणि खते शोधा.",
+    "cropLabel": "पीक (पर्यायी)",
+    "cropPlaceholder": "उदा. तांदूळ, गहू",
+    "seedRecommendations": "बियाणे शिफारसी",
+    "fertilizerRecommendations": "खत शिफारसी",
+    "seed": "बियाणे",
+    "fertilizer": "खत",
+    "reasoning": "कारण",
+    "application": "अर्ज",
+    "disclaimer": "या शिफारसी आहेत. स्थानिक कृषी तज्ञांचा सल्ला घ्या."
   },
   "farmersMarket": {
     "title": "शेतकरी बाजार",

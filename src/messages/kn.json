@@ -38,6 +38,7 @@
     "cropRecommendation": "ಬೆಳೆ ಶಿಫಾರಸು",
     "diseaseDetection": "ರೋಗ ಪತ್ತೆ",
     "soilAnalysis": "ಮಣ್ಣಿನ ವಿಶ್ಲೇಷಣೆ",
+    "seedFertilizerRecommender": "ಬೀಜ ಮತ್ತು ಗೊಬ್ಬರ ಶಿಫಾರಸುಗಾರ",
     "cropCalendar": "ಬೆಳೆ ಕ್ಯಾಲೆಂಡರ್",
     "heatSafety": "ಶಾಖ ಸುರಕ್ಷತೆ",
     "healthChecker": "ಆರೋಗ್ಯ ಪರೀಕ್ಷಕ",
@@ -92,6 +93,19 @@
     "analysisResults": "ವಿಶ್ಲೇಷಣೆಯ ಫಲಿತಾಂಶಗಳು",
     "soilType": "ಗುರುತಿಸಲಾದ ಮಣ್ಣಿನ ಪ್ರಕಾರ",
     "recommendedCrops": "ಶಿಫಾರಸು ಮಾಡಲಾದ ಬೆಳೆಗಳು"
+  },
+  "seedFertilizerRecommender": {
+    "title": "ಬೀಜ ಮತ್ತು ಗೊಬ್ಬರ ಶಿಫಾರಸುಗಾರ",
+    "description": "ನಿಮ್ಮ ಮಣ್ಣು ಮತ್ತು ಹವಾಮಾನಕ್ಕಾಗಿ ಅತ್ಯುತ್ತಮ ಬೀಜಗಳು ಮತ್ತು ಗೊಬ್ಬರಗಳನ್ನು ಹುಡುಕಿ.",
+    "cropLabel": "ಬೆಳೆ (ಐಚ್ಛಿಕ)",
+    "cropPlaceholder": "ಉದಾ., ಅಕ್ಕಿ, ಗೋಧಿ",
+    "seedRecommendations": "ಬೀಜ ಶಿಫಾರಸುಗಳು",
+    "fertilizerRecommendations": "ಗೊಬ್ಬರ ಶಿಫಾರಸುಗಳು",
+    "seed": "ಬೀಜ",
+    "fertilizer": "ಗೊಬ್ಬರ",
+    "reasoning": "ಕಾರಣ",
+    "application": "ಅಪ್ಲಿಕೇಶನ್",
+    "disclaimer": "ಇವು ಶಿಫಾರಸುಗಳು. ಸ್ಥಳೀಯ ಕೃಷಿ ತಜ್ಞರನ್ನು ಸಂಪರ್ಕಿಸಿ."
   },
   "farmersMarket": {
     "title": "ರೈತರ ಮಾರುಕಟ್ಟೆ",

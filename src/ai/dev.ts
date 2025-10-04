@@ -9,3 +9,4 @@ import '@/ai/flows/get-location-name.ts';
 import '@/ai/flows/analyze-soil-and-recommend-crops-from-image.ts';
 import '@/ai/flows/text-to-speech.ts';
 import '@/ai/flows/get-crop-calendar.ts';
+import '@/ai/flows/recommend-seed-and-fertilizer.ts';

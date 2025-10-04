@@ -38,6 +38,7 @@
     "cropRecommendation": "பயிர் பரிந்துரை",
     "diseaseDetection": "நோய் கண்டறிதல்",
     "soilAnalysis": "மண் பகுப்பாய்வு",
+    "seedFertilizerRecommender": "விதை மற்றும் உர பரிந்துரையாளர்",
     "cropCalendar": "பயிர் நாட்காட்டி",
     "heatSafety": "வெப்ப பாதுகாப்பு",
     "healthChecker": "சுகாதார சரிபார்ப்பு",
@@ -92,6 +93,19 @@
     "analysisResults": "பகுப்பாய்வு முடிவுகள்",
     "soilType": "அடையாளம் காணப்பட்ட மண் வகை",
     "recommendedCrops": "பரிந்துரைக்கப்பட்ட பயிர்கள்"
+  },
+  "seedFertilizerRecommender": {
+    "title": "விதை மற்றும் உர பரிந்துரையாளர்",
+    "description": "உங்கள் மண் மற்றும் காலநிலைக்கு சிறந்த விதைகள் மற்றும் உரங்களைக் கண்டறியவும்.",
+    "cropLabel": "பயிர் (விருப்பத்தேர்வு)",
+    "cropPlaceholder": "எ.கா., அரிசி, கோதுமை",
+    "seedRecommendations": "விதை பரிந்துரைகள்",
+    "fertilizerRecommendations": "உர பரிந்துரைகள்",
+    "seed": "விதை",
+    "fertilizer": "உரம்",
+    "reasoning": "காரணம்",
+    "application": "விண்ணப்பம்",
+    "disclaimer": "இவை பரிந்துரைகள். உள்ளூர் விவசாய நிபுணரை அணுகவும்."
   },
   "farmersMarket": {
     "title": "விவசாயிகள் சந்தை",

@@ -38,6 +38,7 @@
     "cropRecommendation": "Crop Recommendation",
     "diseaseDetection": "Disease Detection",
     "soilAnalysis": "Soil Analysis",
+    "seedFertilizerRecommender": "Seed & Fertilizer Recommender",
     "cropCalendar": "Crop Calendar",
     "heatSafety": "Heat Safety",
     "healthChecker": "Health Checker",
@@ -92,6 +93,19 @@
     "analysisResults": "Analysis Results",
     "soilType": "Identified Soil Type",
     "recommendedCrops": "Recommended Crops"
+  },
+  "seedFertilizerRecommender": {
+    "title": "Seed & Fertilizer Recommender",
+    "description": "Find the best seeds and fertilizers for your soil and climate.",
+    "cropLabel": "Crop (Optional)",
+    "cropPlaceholder": "e.g., Rice, Wheat",
+    "seedRecommendations": "Seed Recommendations",
+    "fertilizerRecommendations": "Fertilizer Recommendations",
+    "seed": "Seed",
+    "fertilizer": "Fertilizer",
+    "reasoning": "Reasoning",
+    "application": "Application",
+    "disclaimer": "These are recommendations. Consult a local agricultural expert."
   },
   "farmersMarket": {
     "title": "Farmers Market",

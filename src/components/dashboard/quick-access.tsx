@@ -3,7 +3,7 @@
 import { useLanguage } from "@/hooks/use-language";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import Link from "next/link";
-import { Sprout, Leaf, FileScan, Store } from 'lucide-react';
+import { Sprout, Leaf, FileScan, Store, Bean } from 'lucide-react';
 import type { NavItem } from "@/lib/types";
 
 export function QuickAccess() {
@@ -13,7 +13,7 @@ export function QuickAccess() {
         { title: t('sidebar.cropRecommendation'), href: '/crop-recommendation', icon: Sprout },
         { title: t('sidebar.diseaseDetection'), href: '/disease-detection', icon: Leaf },
         { title: t('sidebar.soilAnalysis'), href: '/soil-analysis', icon: FileScan },
-        { title: t('sidebar.farmersMarket'), href: '/farmers-market', icon: Store },
+        { title: t('sidebar.seedFertilizerRecommender'), href: '/seed-fertilizer-recommender', icon: Bean },
     ];
 
     return (

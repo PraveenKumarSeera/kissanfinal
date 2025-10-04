@@ -38,6 +38,7 @@
     "cropRecommendation": "വിള ശുപാർശ",
     "diseaseDetection": "രോഗ നിർണ്ണയം",
     "soilAnalysis": "മണ്ണ് വിശകലനം",
+    "seedFertilizerRecommender": "വിത്തും വളവും ശുപാർശ ചെയ്യുന്നയാൾ",
     "cropCalendar": "വിള കലണ്ടർ",
     "heatSafety": "ചൂട് സുരക്ഷ",
     "healthChecker": "ആരോഗ്യ പരിശോധന",
@@ -92,6 +93,19 @@
     "analysisResults": "വിശകലന ഫലങ്ങൾ",
     "soilType": "തിരിച്ചറിഞ്ഞ മണ്ണിന്റെ തരം",
     "recommendedCrops": "ശുപാർശ ചെയ്യുന്ന വിളകൾ"
+  },
+  "seedFertilizerRecommender": {
+    "title": "വിത്തും വളവും ശുപാർശ ചെയ്യുന്നയാൾ",
+    "description": "നിങ്ങളുടെ മണ്ണിനും കാലാവസ്ഥയ്ക്കും ഏറ്റവും മികച്ച വിത്തുകളും വളങ്ങളും കണ്ടെത്തുക.",
+    "cropLabel": "വിള (ഓപ്ഷണൽ)",
+    "cropPlaceholder": "ഉദാഹരണത്തിന്, നെല്ല്, ഗോതമ്പ്",
+    "seedRecommendations": "വിത്ത് ശുപാർശകൾ",
+    "fertilizerRecommendations": "വളം ശുപാർശകൾ",
+    "seed": "വിത്ത്",
+    "fertilizer": "വളം",
+    "reasoning": "കാരണം",
+    "application": "പ്രയോഗം",
+    "disclaimer": "ഇവ ശുപാർശകളാണ്. ഒരു പ്രാദേശിക കാർഷിക വിദഗ്ദ്ധനുമായി ബന്ധപ്പെടുക."
   },
   "farmersMarket": {
     "title": "കർഷക വിപണി",

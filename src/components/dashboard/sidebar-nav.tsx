@@ -31,7 +31,8 @@ import {
   Leaf,
   GraduationCap,
   Sparkles,
-  Camera
+  Camera,
+  Bean
 } from 'lucide-react';
 
 export function SidebarNav() {
@@ -66,6 +67,11 @@ export function SidebarNav() {
           title: t('sidebar.soilAnalysis'),
           href: '/soil-analysis',
           icon: FileScan,
+        },
+        {
+          title: t('sidebar.seedFertilizerRecommender'),
+          href: '/seed-fertilizer-recommender',
+          icon: Bean,
         },
         {
           title: t('sidebar.cropCalendar'),

@@ -38,6 +38,7 @@
     "cropRecommendation": "फसल सिफारिश",
     "diseaseDetection": "रोग पहचान",
     "soilAnalysis": "मिट्टी विश्लेषण",
+    "seedFertilizerRecommender": "बीज और उर्वरक सिफारिशकर्ता",
     "cropCalendar": "फसल कैलेंडर",
     "heatSafety": "गर्मी से सुरक्षा",
     "healthChecker": "स्वास्थ्य जांच",
@@ -92,6 +93,19 @@
     "analysisResults": "विश्लेषण के नतीजे",
     "soilType": "पहचाना गया मिट्टी का प्रकार",
     "recommendedCrops": "अनुशंसित फसलें"
+  },
+  "seedFertilizerRecommender": {
+    "title": "बीज और उर्वरक सिफारिशकर्ता",
+    "description": "अपनी मिट्टी और जलवायु के लिए सर्वोत्तम बीज और उर्वरक खोजें।",
+    "cropLabel": "फसल (वैकल्पिक)",
+    "cropPlaceholder": "जैसे, चावल, गेहूँ",
+    "seedRecommendations": "बीज सिफारिशें",
+    "fertilizerRecommendations": "उर्वरक सिफारिशें",
+    "seed": "बीज",
+    "fertilizer": "उर्वरक",
+    "reasoning": "तर्क",
+    "application": "आवेदन",
+    "disclaimer": "ये सिफारिशें हैं। एक स्थानीय कृषि विशेषज्ञ से परामर्श करें।"
   },
   "farmersMarket": {
     "title": "किसान बाज़ार",

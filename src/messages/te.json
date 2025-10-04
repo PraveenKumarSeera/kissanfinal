@@ -38,6 +38,7 @@
     "cropRecommendation": "పంట సిఫార్సు",
     "diseaseDetection": "వ్యాధి నిర్ధారణ",
     "soilAnalysis": "నేల విశ్లేషణ",
+    "seedFertilizerRecommender": "విత్తన & ఎరువుల సిఫార్సుదారు",
     "cropCalendar": "పంట క్యాలెండర్",
     "heatSafety": "వేడి భద్రత",
     "healthChecker": "ఆరోగ్య తనిఖీ",
@@ -92,6 +93,19 @@
     "analysisResults": "విశ్లేషణ ఫలితాలు",
     "soilType": "గుర్తించబడిన నేల రకం",
     "recommendedCrops": "సిఫార్సు చేయబడిన పంటలు"
+  },
+  "seedFertilizerRecommender": {
+    "title": "విత్తన & ఎరువుల సిఫార్సుదారు",
+    "description": "మీ నేల మరియు వాతావరణానికి ఉత్తమమైన విత్తనాలు మరియు ఎరువులను కనుగొనండి.",
+    "cropLabel": "పంట (ఐచ్ఛికం)",
+    "cropPlaceholder": "ఉదా., వరి, గోధుమ",
+    "seedRecommendations": "విత్తన సిఫార్సులు",
+    "fertilizerRecommendations": "ఎరువుల సిఫార్సులు",
+    "seed": "విత్తనం",
+    "fertilizer": "ఎరువు",
+    "reasoning": "కారణం",
+    "application": "అప్లికేషన్",
+    "disclaimer": "ఇవి సిఫార్సులు. స్థానిక వ్యవసాయ నిపుణుడిని సంప్రదించండి."
   },
   "farmersMarket": {
     "title": "రైతుల మార్కెట్",
