@@ -4,9 +4,10 @@ import { analyzeSoilAndRecommendCropsFromImage, type AnalyzeSoilAndRecommendCrop
 import { useLanguage } from "@/hooks/use-language";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { ReadAloudButton } from "@/components/read-aloud-button";
 import { Loader2, UploadCloud, Sprout, FileScan } from 'lucide-react';
 import Image from "next/image";
-import { useState, useCallback } from "react";
+import { useState, useCallback, useMemo } from "react";
 import { useDropzone } from 'react-dropzone';
 import { useToast } from "@/hooks/use-toast";
 
@@ -65,6 +66,11 @@ export default function SoilAnalysisPage() {
             setIsLoading(false);
         };
     };
+    
+    const fullAnalysisText = useMemo(() => {
+        if (!result) return '';
+        return `${t('soilAnalysis.soilType')}: ${result.soilType}. ${t('soilAnalysis.recommendedCrops')}: ${result.recommendedCrops.join(', ')}.`;
+    }, [result, t]);
 
     return (
         <div className="space-y-6">
@@ -106,7 +112,10 @@ export default function SoilAnalysisPage() {
             {result && (
                 <Card>
                     <CardHeader>
-                        <CardTitle>{t('soilAnalysis.analysisResults')}</CardTitle>
+                        <div className="flex justify-between items-center">
+                            <CardTitle>{t('soilAnalysis.analysisResults')}</CardTitle>
+                            <ReadAloudButton text={fullAnalysisText} />
+                        </div>
                     </CardHeader>
                     <CardContent className="space-y-6">
                         <div className="space-y-2">

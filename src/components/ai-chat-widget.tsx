@@ -8,6 +8,7 @@ import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import { Input } from '@/components/ui/input';
 import { ScrollArea } from '@/components/ui/scroll-area';
+import { ReadAloudButton } from '@/components/read-aloud-button';
 import { Bot, Loader2, Mic, Send, User, X } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { Icons } from './icons';
@@ -77,8 +78,11 @@ export function AI_ChatWidget() {
                             {messages.map((message, index) => (
                                 <div key={index} className={cn("flex items-start gap-3", message.role === 'user' ? 'justify-end' : '')}>
                                     {message.role === 'assistant' && <div className="p-2 bg-primary rounded-full text-primary-foreground"><Bot className="w-5 h-5" /></div>}
-                                    <div className={cn("p-3 rounded-lg max-w-xs", message.role === 'user' ? 'bg-primary/90 text-primary-foreground' : 'bg-muted')}>
+                                    <div className={cn("p-3 rounded-lg max-w-xs relative group", message.role === 'user' ? 'bg-primary/90 text-primary-foreground' : 'bg-muted')}>
                                         {message.content}
+                                        {message.role === 'assistant' && (
+                                            <ReadAloudButton text={message.content} className="absolute -bottom-4 -right-4 opacity-0 group-hover:opacity-100 transition-opacity" />
+                                        )}
                                     </div>
                                     {message.role === 'user' && <div className="p-2 bg-muted rounded-full"><User className="w-5 h-5" /></div>}
                                 </div>

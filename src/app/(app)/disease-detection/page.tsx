@@ -5,6 +5,7 @@ import { useLanguage } from "@/hooks/use-language";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
+import { ReadAloudButton } from "@/components/read-aloud-button";
 import { Loader2, UploadCloud, Leaf, CheckCircle, XCircle } from 'lucide-react';
 import Image from "next/image";
 import { useState, useCallback, useMemo } from "react";
@@ -68,6 +69,15 @@ export default function DiseaseDetectionPage() {
         };
     };
 
+    const fullDiagnosisText = useMemo(() => {
+      if (!result) return '';
+      if (result.diseaseIdentification.diseaseDetected) {
+        return `${t('diseaseDetection.diseaseDetected')}: ${result.diseaseIdentification.diseaseName}. ${t('diseaseDetection.organic')}: ${result.remedies.organicRemedies}. ${t('diseaseDetection.chemical')}: ${result.remedies.chemicalRemedies}.`;
+      } else {
+        return t('diseaseDetection.noDiseaseDetected');
+      }
+    }, [result, t]);
+
     return (
         <div className="space-y-6">
             <div>
@@ -108,7 +118,10 @@ export default function DiseaseDetectionPage() {
             {result && (
                 <Card>
                     <CardHeader>
-                        <CardTitle>{t('diseaseDetection.analysisResults')}</CardTitle>
+                        <div className="flex justify-between items-center">
+                            <CardTitle>{t('diseaseDetection.analysisResults')}</CardTitle>
+                            <ReadAloudButton text={fullDiagnosisText} />
+                        </div>
                     </CardHeader>
                     <CardContent className="space-y-6">
                         {result.diseaseIdentification.diseaseDetected ? (

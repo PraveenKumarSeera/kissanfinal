@@ -8,6 +8,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
+import { ReadAloudButton } from "@/components/read-aloud-button";
 import { Loader2, Sparkles } from 'lucide-react';
 import { useToast } from "@/hooks/use-toast";
 
@@ -134,11 +135,17 @@ export default function FarmersMarketPage() {
                                 </Button>
                             </div>
                             <div className="space-y-2">
-                                <Label htmlFor="title">{t('farmersMarket.listingTitleLabel')}</Label>
+                                <div className="flex items-center justify-between">
+                                    <Label htmlFor="title">{t('farmersMarket.listingTitleLabel')}</Label>
+                                    {formData.title && <ReadAloudButton text={formData.title} />}
+                                </div>
                                 <Input id="title" name="title" value={formData.title} onChange={handleInputChange} placeholder="AI-generated title will appear here" required />
                             </div>
                             <div className="space-y-2">
-                                <Label htmlFor="description">{t('farmersMarket.listingDescriptionLabel')}</Label>
+                                <div className="flex items-center justify-between">
+                                    <Label htmlFor="description">{t('farmersMarket.listingDescriptionLabel')}</Label>
+                                    {formData.description && <ReadAloudButton text={formData.description} />}
+                                </div>
                                 <Textarea id="description" name="description" value={formData.description} onChange={handleInputChange} placeholder="AI-generated description will appear here" rows={5} required />
                             </div>
                         </div>

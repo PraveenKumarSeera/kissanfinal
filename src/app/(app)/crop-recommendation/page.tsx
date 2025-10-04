@@ -8,6 +8,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
+import { ReadAloudButton } from "@/components/read-aloud-button";
 import { Loader2, Sprout, BrainCircuit } from 'lucide-react';
 import { useEffect, useState } from "react";
 import { useToast } from "@/hooks/use-toast";
@@ -128,18 +129,29 @@ export default function CropRecommendationPage() {
             {recommendation && (
                 <Card>
                     <CardHeader>
-                        <CardTitle className="flex items-center gap-2"><Sprout className="w-5 h-5 text-primary" /> {t('cropRecommendation.recommendationTitle')}</CardTitle>
+                        <CardTitle className="flex items-center gap-2">
+                            <Sprout className="w-5 h-5 text-primary" /> {t('cropRecommendation.recommendationTitle')}
+                        </CardTitle>
                     </CardHeader>
                     <CardContent className="space-y-4">
-                        <div className="flex flex-wrap gap-2">
-                            {recommendation.crops.map((crop, index) => (
-                                <div key={index} className="bg-primary/20 text-primary-foreground rounded-full px-3 py-1 text-sm font-medium">
-                                    {crop}
-                                </div>
-                            ))}
+                        <div>
+                            <div className="flex items-center justify-between">
+                                <h4 className="font-semibold mb-2">{t('cropRecommendation.recommendationTitle')}</h4>
+                                <ReadAloudButton text={recommendation.crops.join(', ')} />
+                            </div>
+                            <div className="flex flex-wrap gap-2">
+                                {recommendation.crops.map((crop, index) => (
+                                    <div key={index} className="bg-primary/20 text-primary-foreground rounded-full px-3 py-1 text-sm font-medium">
+                                        {crop}
+                                    </div>
+                                ))}
+                            </div>
                         </div>
                         <div>
-                            <h4 className="font-semibold flex items-center gap-2 mb-2"><BrainCircuit className="w-5 h-5" /> {t('cropRecommendation.recommendationReasoning')}</h4>
+                            <div className="flex items-center justify-between">
+                                <h4 className="font-semibold flex items-center gap-2 mb-2"><BrainCircuit className="w-5 h-5" /> {t('cropRecommendation.recommendationReasoning')}</h4>
+                                <ReadAloudButton text={recommendation.reasoning} />
+                            </div>
                             <p className="text-muted-foreground">{recommendation.reasoning}</p>
                         </div>
                     </CardContent>
