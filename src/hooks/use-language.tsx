@@ -16,8 +16,10 @@ const LanguageContext = createContext<LanguageContextType | undefined>(undefined
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const [language, setLanguage] = useState('hi');
+  const [isMounted, setIsMounted] = useState(false);
 
   useEffect(() => {
+    setIsMounted(true);
     const storedLanguage = localStorage.getItem('language');
     if (storedLanguage && translations[storedLanguage]) {
       setLanguage(storedLanguage);
@@ -32,18 +34,20 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   };
 
   const t = (key: string, ...args: (string | number)[]): string => {
+    // On the server, or before the client has mounted, always use the default language to ensure consistency.
+    const effectiveLanguage = isMounted ? language : 'hi';
     const keys = key.split('.');
-    let result = translations[language];
+    let result = translations[effectiveLanguage];
     for (const k of keys) {
       result = result?.[k];
       if (result === undefined) {
-        // Fallback to English if translation is missing
+        // Fallback to English if translation is missing in the current language
         let fallback = translations['en'];
         for (const fk of keys) {
           fallback = fallback?.[fk];
         }
         if (fallback === undefined) {
-          return key;
+          return key; // Return the key if no translation is found at all
         }
         result = fallback;
         break;
@@ -58,12 +62,12 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
     return String(result || key);
   };
-
+  
   const value = useMemo(() => ({
     language,
     setLanguage: handleSetLanguage,
     t,
-  }), [language]);
+  }), [language, isMounted]);
 
   return (
     <LanguageContext.Provider value={value}>
