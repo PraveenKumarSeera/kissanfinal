@@ -16,7 +16,7 @@ const translations: Record<string, any> = { en, hi, bn, ta, te, mr, gu, kn, ml }
 type LanguageContextType = {
   language: string;
   setLanguage: (language: string) => void;
-  t: (key: string, ...args: (string | number)[]) => string;
+  t: (key: string, options?: { returnObjects: boolean }) => any;
 };
 
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
@@ -42,10 +42,11 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     }
   };
 
-  const t = (key: string, ...args: (string | number)[]): string => {
+  const t = (key: string, options?: { returnObjects: boolean }): any => {
     const effectiveLanguage = isMounted ? language : 'hi';
     const keys = key.split('.');
     let result = translations[effectiveLanguage];
+    
     for (const k of keys) {
       result = result?.[k];
       if (result === undefined) {
@@ -61,10 +62,12 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       }
     }
 
-    if (typeof result === 'string') {
-        return result.replace(/{(\d+)}/g, (match, index) => {
-            return typeof args[index] !== 'undefined' ? String(args[index]) : match;
-        });
+    if (options?.returnObjects) {
+      return result;
+    }
+    
+    if (typeof result === 'object' && result !== null) {
+      return key;
     }
 
     return String(result || key);

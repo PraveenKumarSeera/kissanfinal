@@ -25,9 +25,21 @@
     "dailyTip": "Daily Farming Tip",
     "quickAccess": "Quick Access",
     "marketPrices": "Market Prices",
-    "infoHub": "Information Hub",
-    "news": "Agricultural News",
-    "schemes": "Government Schemes",
+    "infoHub": {
+        "title": "Information Hub",
+        "news": "Agricultural News",
+        "schemes": "Government Schemes",
+        "newsItems": [
+            { "title": "New Monsoon Forecast Promises Good Yields", "excerpt": "IMD predicts a favorable monsoon season...", "source": "AgriNews Today" },
+            { "title": "Government Increases MSP for Kharif Crops", "excerpt": "The Cabinet has approved a hike in Minimum Support Prices...", "source": "PIB" },
+            { "title": "Organic Farming Sees 20% Growth in India", "excerpt": "A new report shows a significant shift towards organic practices...", "source": "The Eco Times" }
+        ],
+        "schemeItems": [
+            { "title": "PM-KISAN Samman Nidhi", "excerpt": "Financial support of ₹6,000 per year for small and marginal farmers." },
+            { "title": "Pradhan Mantri Fasal Bima Yojana (PMFBY)", "excerpt": "Crop insurance scheme to protect against yield losses." },
+            { "title": "Kisan Credit Card (KCC)", "excerpt": "Provides affordable credit to farmers for their cultivation needs." }
+        ]
+    },
     "crop": "Crop",
     "price": "Price / Quintal",
     "market": "Market",
