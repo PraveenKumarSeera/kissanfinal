@@ -43,6 +43,7 @@
     "cropCalendar": "పంట క్యాలెండర్",
     "schemeSuggester": "పథకం సూచించేవాడు",
     "profitPredictor": "లాభ సూచిక",
+    "documentTranslator": "పత్రం అనువాదకుడు",
     "heatSafety": "వేడి భద్రత",
     "healthChecker": "ఆరోగ్య తనిఖీ",
     "financialAdvisor": "ఆర్థిక సలహాదారు",
@@ -223,6 +224,21 @@
     "riskLevel": "మొత్తం ప్రమాద స్థాయి",
     "riskFactors": "కీలక ప్రమాద కారకాలు",
     "recommendations": "సిఫార్సులు"
+  },
+  "documentTranslator": {
+    "title": "పత్రం అనువాదకుడు",
+    "description": "ప్రభుత్వ పత్రాన్ని అనువదించడానికి మరియు సరళీకృతం చేయడానికి దాని ఫోటోను అప్‌లోడ్ చేయండి.",
+    "uploadPrompt": "పత్రం ఫోటోను అప్‌లోడ్ చేయడానికి లేదా లాగడానికి క్లిక్ చేయండి",
+    "upload": "ఫైల్ అప్‌లోడ్ చేయండి",
+    "camera": "కెమెరా ఉపయోగించండి",
+    "capture": "ఫోటో తీయండి",
+    "imagePreview": "పత్రం ప్రివ్యూ",
+    "analyzeButton": "పత్రాన్ని విశ్లేషించండి",
+    "retakeButton": "మళ్లీ తీయండి / కొత్తది ఎంచుకోండి",
+    "analyzing": "పత్రాన్ని విశ్లేషిస్తోంది...",
+    "analysisResults": "విశ్లేషణ ఫలితాలు",
+    "simplifiedExplanation": "సరళీకృత వివరణ",
+    "translatedText": "పూర్తి అనువదించబడిన టెక్స్ట్"
   },
   "chat": {
     "title": "కిసాన్-కనెక్ట్ సహాయకుడు",

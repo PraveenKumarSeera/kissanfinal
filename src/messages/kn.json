@@ -43,6 +43,7 @@
     "cropCalendar": "ಬೆಳೆ ಕ್ಯಾಲೆండರ್",
     "schemeSuggester": "ಯೋಜನೆ ಸೂಚಕ",
     "profitPredictor": "ಲಾಭ ಭವಿಷ್ಯಸೂಚಕ",
+    "documentTranslator": "ಡಾಕ್ಯುಮೆಂಟ್ ಅನುವಾದಕ",
     "heatSafety": "ಶಾಖ ಸುರಕ್ಷತೆ",
     "healthChecker": "ಆರೋಗ್ಯ ಪರೀಕ್ಷಕ",
     "financialAdvisor": "ಹಣಕಾಸು ಸಲಹೆಗಾರ",
@@ -223,6 +224,21 @@
     "riskLevel": "ಒಟ್ಟಾರೆ ಅಪಾಯದ ಮಟ್ಟ",
     "riskFactors": "ಪ್ರಮುಖ ಅಪಾಯದ ಅಂಶಗಳು",
     "recommendations": "ಶಿಫಾರಸುಗಳು"
+  },
+  "documentTranslator": {
+    "title": "ಡಾಕ್ಯುಮೆಂಟ್ ಅನುವಾದಕ",
+    "description": "ಸರ್ಕಾರಿ ಡಾಕ್ಯುಮೆಂಟ್ ಅನ್ನು ಅನುವಾದಿಸಲು ಮತ್ತು ಸರಳಗೊಳಿಸಲು ಅದರ ಫೋಟೋವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ.",
+    "uploadPrompt": "ಡಾಕ್ಯುಮೆಂಟ್ ಫೋಟೋವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ಅಥವಾ ಎಳೆಯಲು ಕ್ಲಿಕ್ ಮಾಡಿ",
+    "upload": "ಫೈಲ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+    "camera": "ಕ್ಯಾಮೆರಾ ಬಳಸಿ",
+    "capture": "ಫೋಟೋ ತೆಗೆಯಿರಿ",
+    "imagePreview": "ಡಾಕ್ಯುಮೆಂಟ್ ಪೂರ್ವವೀಕ್ಷಣೆ",
+    "analyzeButton": "ಡಾಕ್ಯುಮೆಂಟ್ ಅನ್ನು ವಿಶ್ಲೇಷಿಸಿ",
+    "retakeButton": "ಮತ್ತೆ ತೆಗೆದುಕೊಳ್ಳಿ / ಹೊಸದನ್ನು ಆರಿಸಿ",
+    "analyzing": "ಡಾಕ್ಯುಮೆಂಟ್ ಅನ್ನು ವಿಶ್ಲೇಷಿಸಲಾಗುತ್ತಿದೆ...",
+    "analysisResults": "ವಿಶ್ಲೇಷಣೆಯ ಫಲಿತಾಂಶಗಳು",
+    "simplifiedExplanation": "ಸರಳೀಕೃತ ವಿವರಣೆ",
+    "translatedText": "ಪೂರ್ಣ ಅನುವಾದಿತ ಪಠ್ಯ"
   },
   "chat": {
     "title": "ಕಿಸಾನ್-ಕನೆಕ್ಟ್ ಸಹಾಯಕ",

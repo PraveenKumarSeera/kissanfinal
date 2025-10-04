@@ -43,6 +43,7 @@
     "cropCalendar": "ফসল ক্যালেন্ডার",
     "schemeSuggester": "প্রকল্প পরামর্শক",
     "profitPredictor": "লাভ ভবিষ্যদ্বাণীকারী",
+    "documentTranslator": "নথি অনুবাদক",
     "heatSafety": "তাপ নিরাপত্তা",
     "healthChecker": "স্বাস্থ্য পরীক্ষক",
     "financialAdvisor": "আর্থিক উপদেষ্টা",
@@ -223,6 +224,21 @@
     "riskLevel": "সামগ্রিক ঝুঁকির স্তর",
     "riskFactors": "মূল ঝুঁকি উপাদান",
     "recommendations": "সুপারিশসমূহ"
+  },
+  "documentTranslator": {
+    "title": "নথি অনুবাদক",
+    "description": "অনুবাদ এবং সরল করার জন্য একটি সরকারি নথির ছবি আপলোড করুন।",
+    "uploadPrompt": "একটি নথি ছবি আপলোড করতে বা টেনে আনতে ক্লিক করুন",
+    "upload": "ফাইল আপলোড করুন",
+    "camera": "ক্যামেরা ব্যবহার করুন",
+    "capture": "ছবি তুলুন",
+    "imagePreview": "নথি পূর্বরূপ",
+    "analyzeButton": "নথি বিশ্লেষণ করুন",
+    "retakeButton": "আবার তুলুন / নতুন চয়ন করুন",
+    "analyzing": "নথি বিশ্লেষণ করা হচ্ছে...",
+    "analysisResults": "বিশ্লেষণ ফলাফল",
+    "simplifiedExplanation": "সরলীকৃত ব্যাখ্যা",
+    "translatedText": "সম্পূর্ণ অনূদিত পাঠ্য"
   },
   "chat": {
     "title": "কিসান-কানেক্ট सहायक",

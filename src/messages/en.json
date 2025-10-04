@@ -43,6 +43,7 @@
     "cropCalendar": "Crop Calendar",
     "schemeSuggester": "Scheme Suggester",
     "profitPredictor": "Profit Predictor",
+    "documentTranslator": "Document Translator",
     "heatSafety": "Heat Safety",
     "healthChecker": "Health Checker",
     "financialAdvisor": "Financial Advisor",
@@ -223,6 +224,21 @@
     "riskLevel": "Overall Risk Level",
     "riskFactors": "Key Risk Factors",
     "recommendations": "Recommendations"
+  },
+  "documentTranslator": {
+    "title": "Document Translator",
+    "description": "Upload a photo of a government document to translate and simplify it.",
+    "uploadPrompt": "Click to upload or drag and drop a document photo",
+    "upload": "Upload File",
+    "camera": "Use Camera",
+    "capture": "Capture Photo",
+    "imagePreview": "Document Preview",
+    "analyzeButton": "Analyze Document",
+    "retakeButton": "Retake / Choose New",
+    "analyzing": "Analyzing Document...",
+    "analysisResults": "Analysis Results",
+    "simplifiedExplanation": "Simplified Explanation",
+    "translatedText": "Full Translated Text"
   },
   "chat": {
     "title": "kissan-connect Assistant",

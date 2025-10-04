@@ -43,6 +43,7 @@
     "cropCalendar": "पीक कॅलेंडर",
     "schemeSuggester": "योजना सूचक",
     "profitPredictor": "नफा આગાહીकर्ता",
+    "documentTranslator": "दस्तऐवज अनुवादक",
     "heatSafety": "उष्णता सुरक्षा",
     "healthChecker": "आरोग्य तपासणी",
     "financialAdvisor": "आर्थिक सल्लागार",
@@ -223,6 +224,21 @@
     "riskLevel": "एकूण जोखीम पातळी",
     "riskFactors": "मुख्य जोखीम घटक",
     "recommendations": "शिफारसी"
+  },
+  "documentTranslator": {
+    "title": "दस्तऐवज अनुवादक",
+    "description": "सरकारी दस्तऐवज भाषांतरित करण्यासाठी आणि सोपे करण्यासाठी त्याचा फोटो अपलोड करा.",
+    "uploadPrompt": "दस्तऐवजाचा फोटो अपलोड करण्यासाठी किंवा ड्रॅग करण्यासाठी क्लिक करा",
+    "upload": "फाइल अपलोड करा",
+    "camera": "कॅमेरा वापरा",
+    "capture": "फोटो काढा",
+    "imagePreview": "दस्तऐवज पूर्वावलोकन",
+    "analyzeButton": "दस्तऐवजाचे विश्लेषण करा",
+    "retakeButton": "पुन्हा घ्या / नवीन निवडा",
+    "analyzing": "दस्तऐवजाचे विश्लेषण करत आहे...",
+    "analysisResults": "विश्लेषण परिणाम",
+    "simplifiedExplanation": "सरलीकृत स्पष्टीकरण",
+    "translatedText": "पूर्ण अनुवादित मजकूर"
   },
   "chat": {
     "title": "किसान-कनेक्ट सहाय्यक",

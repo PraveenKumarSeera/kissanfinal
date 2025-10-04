@@ -33,7 +33,8 @@ import {
   Sparkles,
   Camera,
   Bean,
-  DollarSign
+  DollarSign,
+  FileText
 } from 'lucide-react';
 
 export function SidebarNav() {
@@ -84,6 +85,11 @@ export function SidebarNav() {
           href: '/profit-predictor',
           icon: DollarSign,
         },
+        {
+          title: t('sidebar.documentTranslator'),
+          href: '/document-translator',
+          icon: FileText,
+        }
       ],
     },
     {

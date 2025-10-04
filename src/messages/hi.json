@@ -43,6 +43,7 @@
     "cropCalendar": "फसल कैलेंडर",
     "schemeSuggester": "योजना सुझावक",
     "profitPredictor": "लाभ भविष्यवक्ता",
+    "documentTranslator": "दस्तावेज़ अनुवादक",
     "heatSafety": "गर्मी से सुरक्षा",
     "healthChecker": "स्वास्थ्य जांच",
     "financialAdvisor": "वित्तीय सलाहकार",
@@ -223,6 +224,21 @@
     "riskLevel": "समग्र जोखिम स्तर",
     "riskFactors": "मुख्य जोखिम कारक",
     "recommendations": "सिफारिशें"
+  },
+  "documentTranslator": {
+    "title": "दस्तावेज़ अनुवादक",
+    "description": "किसी सरकारी दस्तावेज़ का अनुवाद और सरलीकरण करने के लिए उसका फ़ोटो अपलोड करें।",
+    "uploadPrompt": "दस्तावेज़ का फ़ोटो अपलोड करने के लिए क्लिक करें या खींचें और छोड़ें",
+    "upload": "फ़ाइल अपलोड करें",
+    "camera": "कैमरे का उपयोग करें",
+    "capture": "फ़ोटो खींचें",
+    "imagePreview": "दस्तावेज़ पूर्वावलोकन",
+    "analyzeButton": "दस्तावेज़ का विश्लेषण करें",
+    "retakeButton": "फिर से लें / नया चुनें",
+    "analyzing": "दस्तावेज़ का विश्लेषण हो रहा है...",
+    "analysisResults": "विश्लेषण परिणाम",
+    "simplifiedExplanation": "सरलीकृत स्पष्टीकरण",
+    "translatedText": "पूर्ण अनुवादित पाठ"
   },
   "chat": {
     "title": "किसान-कनेक्ट सहायक",

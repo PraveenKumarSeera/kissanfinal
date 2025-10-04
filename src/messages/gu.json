@@ -42,6 +42,7 @@
     "cropCalendar": "પાક કેલેન્ડર",
     "schemeSuggester": "યોજના સૂચક",
     "profitPredictor": "નફા આગાહી કરનાર",
+    "documentTranslator": "દસ્તાવેજ અનુવાદક",
     "heatSafety": "ગરમીથી સુરક્ષા",
     "healthChecker": "આરોગ્ય તપાસનાર",
     "financialAdvisor": "નાણાકીય સલાહકાર",
@@ -222,6 +223,21 @@
     "riskLevel": "એકંદરે જોખમ સ્તર",
     "riskFactors": "મુખ્ય જોખમ પરિબળો",
     "recommendations": "ભલામણો"
+  },
+  "documentTranslator": {
+    "title": "દસ્તાવેજ અનુવાદક",
+    "description": "સરકારી દસ્તાવેજનું ભાષાંતર કરવા અને તેને સરળ બનાવવા માટે તેનો ફોટો અપલોડ કરો.",
+    "uploadPrompt": "દસ્તાવેજનો ફોટો અપલોડ કરવા માટે ક્લિક કરો અથવા ખેંચીને મૂકો",
+    "upload": "ફાઇલ અપલોડ કરો",
+    "camera": "કેમેરાનો ઉપયોગ કરો",
+    "capture": "ફોટો પાડો",
+    "imagePreview": "દસ્તાવેજ પૂર્વાવલોકન",
+    "analyzeButton": "દસ્તાવેજનું વિશ્લેષણ કરો",
+    "retakeButton": "ફરીથી લો / નવું પસંદ કરો",
+    "analyzing": "દસ્તાવેજનું વિશ્લેષણ કરી રહ્યું છે...",
+    "analysisResults": "વિશ્લેષણ પરિણામો",
+    "simplifiedExplanation": "સરળ સમજૂતી",
+    "translatedText": "સંપૂર્ણ અનુવાદિત લખાણ"
   },
   "chat": {
     "title": "કિસાન-કનેક્ટ સહાયક",
