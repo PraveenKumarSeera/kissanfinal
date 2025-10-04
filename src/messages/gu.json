@@ -1,7 +1,7 @@
 {
-  "appName": "એગ્રિવિઝન",
+  "appName": "કિસાન-કનેક્ટ",
   "login": {
-    "title": "એગ્રિવિઝનમાં આપનું સ્વાગત છે",
+    "title": "કિસાન-કનેક્ટમાં આપનું સ્વાગત છે",
     "subtitle": "તમારું AI-સંચાલિત ખેતી સાથી. કૃપા કરીને ચાલુ રાખવા માટે લોગ ઇન કરો.",
     "emailLabel": "ઇમેઇલ",
     "emailPlaceholder": "you@example.com",
@@ -112,7 +112,7 @@
   },
   "seedFertilizerRecommender": {
     "title": "બીજ અને ખાતર ભલામણકર્તા",
-    "description": "તમારી માટી અને ਆબોહવા માટે શ્રેષ્ઠ બીજ અને ખાતરો શોધો.",
+    "description": "તમારી માટી અને આબોહવા માટે શ્રેષ્ઠ બીજ અને ખાતરો શોધો.",
     "cropLabel": "પાક (વૈકલ્પિક)",
     "cropPlaceholder": "દા.ત., ચોખા, ઘઉં",
     "seedRecommendations": "બીજ ભલામણો",
@@ -152,10 +152,10 @@
     "regionLabel": "પ્રદેશ",
     "cropLabel": "પાક",
     "cropPlaceholder": "દા.ત., ઘઉં",
-    "generateButton": "કેલેન્ડर બનાવો",
+    "generateButton": "કેલેન્ડર બનાવો",
     "generating": "બનાવી રહ્યું છે...",
     "calendarFor": "માટે કેલેન્ડર",
-    "activity": "પ્રવૃત્τι",
+    "activity": "પ્રવૃત્તિ",
     "date": "તારીખ / સમયગાળો",
     "notes": "નોંધો"
   },
@@ -192,7 +192,7 @@
     "applicationLink": "સત્તાવાર લિંક / હેલ્પલાઇન"
   },
   "chat": {
-    "title": "એગ્રિવિઝન સહાયક",
+    "title": "કિસાન-કનેક્ટ સહાયક",
     "placeholder": "એક પ્રશ્ન પૂછો અથવા માઇકનો ઉપયોગ કરો...",
     "listening": "સાંભળી રહ્યું છે..."
   },

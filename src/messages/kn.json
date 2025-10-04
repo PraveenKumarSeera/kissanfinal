@@ -1,8 +1,8 @@
 
 {
-  "appName": "ಅಗ್ರಿವಿಷನ್",
+  "appName": "ಕಿಸಾನ್-ಕನೆಕ್ಟ್",
   "login": {
-    "title": "ಅಗ್ರಿವಿಷನ್‌ಗೆ ಸ್ವಾಗತ",
+    "title": "ಕಿಸಾನ್-ಕನೆಕ್ಟ್‌ಗೆ ಸ್ವಾಗತ",
     "subtitle": "ನಿಮ್ಮ AI-ಚಾಲಿತ ಕೃಷಿ ಸಂಗಾತಿ. ದಯವಿಟ್ಟು ಮುಂದುವರೆಯಲು ಲಾಗಿನ್ ಮಾಡಿ.",
     "emailLabel": "ಇಮೇಲ್",
     "emailPlaceholder": "you@example.com",
@@ -21,7 +21,7 @@
     "irrigationAlert": "ನೀರಾವರಿ ಎಚ್ಚರಿಕೆ",
     "irrigationAlertDesc": "ನಿಮ್ಮ ವಾಯುವ್ಯ ವಲಯದ ಜಮೀನುಗಳಲ್ಲಿ ತೇವಾಂಶದ ಮಟ್ಟ ಕಡಿಮೆ ಇದೆ. ಮುಂದಿನ 24 ಗಂಟೆಗಳಲ್ಲಿ ನೀರಾವರಿ ಮಾಡುವುದನ್ನು ಪರಿಗಣಿಸಿ.",
     "diseaseForecast": "ರೋಗದ ಮುನ್ಸೂಚನೆ",
-    "diseaseForecastDesc": "ಹೆಚ್ಚಿನ ಆರ್ದ್ರತೆ ಮತ್ತು ಮಧ್ಯಮ ತಾಪಮಾನವು ಬೂజు ರೋಗದ ಅಪಾಯವನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ. ನಿಮ್ಮ ಬೆಳೆಗಳನ್ನು ಹತ್ತಿರದಿಂದ ಗಮನಿಸಿ.",
+    "diseaseForecastDesc": "ಹೆಚ್ಚಿನ ಆರ್ದ್ರತೆ ಮತ್ತು ಮಧ್ಯಮ ತಾಪಮಾನವು ಬೂಜು ರೋಗದ ಅಪಾಯವನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ. ನಿಮ್ಮ ಬೆಳೆಗಳನ್ನು ಹತ್ತಿರದಿಂದ ಗಮನಿಸಿ.",
     "dailyTip": "ದೈನಂದಿನ ಕೃಷಿ ಸಲಹೆ",
     "quickAccess": "ತ್ವರಿತ ಪ್ರವೇಶ",
     "marketPrices": "ಮಾರುಕಟ್ಟೆ ದರಗಳು",
@@ -40,7 +40,7 @@
     "diseaseDetection": "ರೋಗ ಪತ್ತೆ",
     "soilAnalysis": "ಮಣ್ಣಿನ ವಿಶ್ಲೇಷಣೆ",
     "seedFertilizerRecommender": "ಬೀಜ ಮತ್ತು ಗೊಬ್ಬರ ಶಿಫಾರಸುಗಾರ",
-    "cropCalendar": "ಬೆಳೆ ಕ್ಯಾಲೆಂಡರ್",
+    "cropCalendar": "ಬೆಳೆ ಕ್ಯಾಲೆండರ್",
     "schemeSuggester": "ಯೋಜನೆ ಸೂಚಕ",
     "heatSafety": "ಶಾಖ ಸುರಕ್ಷತೆ",
     "healthChecker": "ಆರೋಗ್ಯ ಪರೀಕ್ಷಕ",
@@ -138,7 +138,7 @@
     "pricePlaceholder": "ಉದಾ., ಪ್ರತಿ ಕೆಜಿಗೆ ₹30",
     "locationLabel": "ಸ್ಥಳ",
     "locationPlaceholder": "ಉದಾ., ನಾಸಿಕ್, ಮಹಾರಾಷ್ಟ್ರ",
-    "qualityLabel": "ಗುણಮಟ್ಟದ ವಿವರಗಳು",
+    "qualityLabel": "ಗುಣಮಟ್ಟದ ವಿವರಗಳು",
     "qualityPlaceholder": "ಉದಾ., ತಾಜಾ ಕೊಯ್ಲು, ಸಾವಯವ",
     "listingTitleLabel": "ಪಟ್ಟಿಯ ಶೀರ್ಷಿಕೆ",
     "listingDescriptionLabel": "ವಿವರಣೆ",
@@ -193,7 +193,7 @@
     "applicationLink": "ಅಧಿಕೃತ ಲಿಂಕ್ / ಸಹಾಯವಾಣಿ"
   },
   "chat": {
-    "title": "ಅಗ್ರಿವಿಷನ್ ಸಹಾಯಕ",
+    "title": "ಕಿಸಾನ್-ಕನೆಕ್ಟ್ ಸಹಾಯಕ",
     "placeholder": "ಒಂದು ಪ್ರಶ್ನೆ ಕೇಳಿ ಅಥವಾ ಮೈಕ್ ಬಳಸಿ...",
     "listening": "ಕೇಳುತ್ತಿದೆ..."
   },
@@ -201,7 +201,7 @@
     "profile": "ಪ್ರೊಫೈಲ್",
     "billing": "ಬಿಲ್ಲಿಂಗ್",
     "settings": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
-    "logout": "ಲಾಗ್ ಔట్"
+    "logout": "ಲಾಗ್ ಔಟ್"
   },
   "general": {
     "error": "ಒಂದು ದೋಷ ಸಂಭವಿಸಿದೆ",

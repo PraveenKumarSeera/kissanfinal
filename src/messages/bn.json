@@ -1,8 +1,8 @@
 
 {
-  "appName": "এগ্রিভিশন",
+  "appName": "কিসান-কানেক্ট",
   "login": {
-    "title": "এগ্রিভিশনে স্বাগতম",
+    "title": "কিসান-কানেক্টে স্বাগতম",
     "subtitle": "আপনার এআই-চালিত কৃষি সঙ্গী। অনুগ্রহ করে চালিয়ে যেতে লগ ইন করুন।",
     "emailLabel": "ইমেল",
     "emailPlaceholder": "you@example.com",
@@ -39,7 +39,7 @@
     "cropRecommendation": "ফসল সুপারিশ",
     "diseaseDetection": "রোগ সনাক্তকরণ",
     "soilAnalysis": "মাটি বিশ্লেষণ",
-    "seedFertilizerRecommender": "বীج ও সার সুপারিশকারী",
+    "seedFertilizerRecommender": "বীজ ও সার সুপারিশকারী",
     "cropCalendar": "ফসল ক্যালেন্ডার",
     "schemeSuggester": "প্রকল্প পরামর্শক",
     "heatSafety": "তাপ নিরাপত্তা",
@@ -61,7 +61,7 @@
     "locationLabel": "অবস্থান",
     "locationPlaceholder": "আপনার অবস্থান সনাক্ত করা হচ্ছে...",
     "soilTypeLabel": "মাটির ধরন",
-    "soilTypePlaceholder": "যেমন, দোআঁש, এঁটেল, বেলে",
+    "soilTypePlaceholder": "যেমন, দোআঁশ, এঁটেল, বেলে",
     "specificSoilLabel": "নির্দিষ্ট মাটি বৈশিষ্ট্য (ঐচ্ছিক)",
     "specificSoilPlaceholder": "যেমন, pH 6.5, উচ্চ নাইট্রোজেন",
     "specificWeatherLabel": "নির্দিষ্ট আবহাওয়া পরিস্থিতি (ঐচ্ছিক)",
@@ -112,7 +112,7 @@
     "retakeButton": "আবার তুলুন / নতুন চয়ন করুন"
   },
   "seedFertilizerRecommender": {
-    "title": "বীج ও সার সুপারিশকারী",
+    "title": "বীজ ও সার সুপারিশকারী",
     "description": "আপনার মাটি এবং জলবায়ুর জন্য সেরা বীজ এবং সার খুঁজুন।",
     "cropLabel": "ফসল (ঐচ্ছিক)",
     "cropPlaceholder": "যেমন, ধান, গম",
@@ -183,7 +183,7 @@
       "machinery": "যন্ত্রপাতি"
     },
     "findSchemes": "প্রকল্প খুঁজুন",
-    "findingSchemes": "প্রকল্প খোঁجا হচ্ছে...",
+    "findingSchemes": "প্রকল্প খোঁজা হচ্ছে...",
     "suggestedSchemes": "প্রস্তাবিত প্রকল্পসমূহ",
     "schemeName": "প্রকল্পের নাম",
     "benefits": "সুবিধা",
@@ -193,9 +193,9 @@
     "applicationLink": "অফিসিয়াল লিঙ্ক / हेल्पलाइन"
   },
   "chat": {
-    "title": "এগ্রিভিশন सहायक",
+    "title": "কিসান-কানেক্ট सहायक",
     "placeholder": "একটি প্রশ্ন জিজ্ঞাসা করুন বা মাইک ব্যবহার করুন...",
-    "listening": "שומע..."
+    "listening": "শুনছি..."
   },
   "userNav": {
     "profile": "প্রোফাইল",

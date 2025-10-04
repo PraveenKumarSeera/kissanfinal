@@ -5,7 +5,7 @@ import { LanguageProvider } from '@/hooks/use-language';
 import { LocationProvider } from '@/hooks/use-location';
 
 export const metadata: Metadata = {
-  title: 'AgriVision',
+  title: 'kissan-connect',
   description: 'Your AI-powered farming companion.',
 };
 

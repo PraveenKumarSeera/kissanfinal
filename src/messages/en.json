@@ -1,8 +1,8 @@
 
 {
-  "appName": "AgriVision",
+  "appName": "kissan-connect",
   "login": {
-    "title": "Welcome to AgriVision",
+    "title": "Welcome to kissan-connect",
     "subtitle": "Your AI-powered farming companion. Please log in to continue.",
     "emailLabel": "Email",
     "emailPlaceholder": "you@example.com",
@@ -193,7 +193,7 @@
     "applicationLink": "Official Link / Helpline"
   },
   "chat": {
-    "title": "AgriVision Assistant",
+    "title": "kissan-connect Assistant",
     "placeholder": "Ask a question or use the mic...",
     "listening": "Listening..."
   },
