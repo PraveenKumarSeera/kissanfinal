@@ -42,6 +42,7 @@
     "seedFertilizerRecommender": "విత్తన & ఎరువుల సిఫార్సుదారు",
     "cropCalendar": "పంట క్యాలెండర్",
     "schemeSuggester": "పథకం సూచించేవాడు",
+    "profitPredictor": "లాభ సూచిక",
     "heatSafety": "వేడి భద్రత",
     "healthChecker": "ఆరోగ్య తనిఖీ",
     "financialAdvisor": "ఆర్థిక సలహాదారు",
@@ -191,6 +192,37 @@
     "requiredDocuments": "అవసరమైన పత్రాలు",
     "howToApply": "ఎలా దరఖాస్తు చేయాలి",
     "applicationLink": "అధికారిక లింక్ / హెల్ప్‌లైన్"
+  },
+  "profitPredictor": {
+    "description": "నాటడానికి ముందు లాభాన్ని అనుకరించండి మరియు ప్రమాదాన్ని విశ్లేషించండి.",
+    "enterDetails": "విశ్లేషణ కోసం వివరాలను నమోదు చేయండి",
+    "soilFertilityLabel": "నేల సారం",
+    "soilFertilityPlaceholder": "నేల సారాన్ని ఎంచుకోండి",
+    "fertilityOptions": {
+      "high": "అధిక",
+      "medium": "మధ్యస్థ",
+      "low": "తక్కువ"
+    },
+    "marketTrendLabel": "మార్కెట్ ధోరణి",
+    "marketTrendPlaceholder": "మార్కెట్ ధోరణిని ఎంచుకోండి",
+    "marketTrendOptions": {
+      "high": "అధిక డిమాండ్",
+      "stable": "స్థిరమైన",
+      "low": "తక్కువ ధరలు అంచనా"
+    },
+    "estimatedCostLabel": "సాగు అంచనా వ్యయం",
+    "estimatedCostPlaceholder": "ఉదా., ఎకరానికి ₹15,000",
+    "analyzeButton": "లాభం & ప్రమాదాన్ని విశ్లేషించండి",
+    "analyzing": "విశ్లేషిస్తోంది...",
+    "analysisResults": "సూచన ఫలితాలు",
+    "profitPrediction": "లాభ సూచన (ఒక యూనిట్‌కు)",
+    "bestCase": "ఉత్తమ పరిస్థితి",
+    "worstCase": "అధ్వాన్న పరిస్థితి",
+    "mostLikely": "అత్యంత సంభావ్య",
+    "riskAnalysis": "ప్రమాద విశ్లేషణ",
+    "riskLevel": "మొత్తం ప్రమాద స్థాయి",
+    "riskFactors": "కీలక ప్రమాద కారకాలు",
+    "recommendations": "సిఫార్సులు"
   },
   "chat": {
     "title": "కిసాన్-కనెక్ట్ సహాయకుడు",

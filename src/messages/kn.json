@@ -42,6 +42,7 @@
     "seedFertilizerRecommender": "ಬೀಜ ಮತ್ತು ಗೊಬ್ಬರ ಶಿಫಾರಸುಗಾರ",
     "cropCalendar": "ಬೆಳೆ ಕ್ಯಾಲೆండರ್",
     "schemeSuggester": "ಯೋಜನೆ ಸೂಚಕ",
+    "profitPredictor": "ಲಾಭ ಭವಿಷ್ಯಸೂಚಕ",
     "heatSafety": "ಶಾಖ ಸುರಕ್ಷತೆ",
     "healthChecker": "ಆರೋಗ್ಯ ಪರೀಕ್ಷಕ",
     "financialAdvisor": "ಹಣಕಾಸು ಸಲಹೆಗಾರ",
@@ -191,6 +192,37 @@
     "requiredDocuments": "ಅಗತ್ಯ ದಾಖಲೆಗಳು",
     "howToApply": "ಅನ್ವಯಿಸುವುದು ಹೇಗೆ",
     "applicationLink": "ಅಧಿಕೃತ ಲಿಂಕ್ / ಸಹಾಯವಾಣಿ"
+  },
+  "profitPredictor": {
+    "description": "ನಾಟಿ ಮಾಡುವ ಮೊದಲು ಲಾಭವನ್ನು ಅನುಕರಿಸಿ ಮತ್ತು ಅಪಾಯವನ್ನು ವಿಶ್ಲೇಷಿಸಿ.",
+    "enterDetails": "ವಿಶ್ಲೇಷಣೆಗಾಗಿ ವಿವರಗಳನ್ನು ನಮೂದಿಸಿ",
+    "soilFertilityLabel": "ಮಣ್ಣಿನ ಫಲವತ್ತತೆ",
+    "soilFertilityPlaceholder": "ಮಣ್ಣಿನ ಫಲವತ್ತತೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "fertilityOptions": {
+      "high": "ಹೆಚ್ಚು",
+      "medium": "ಮಧ್ಯಮ",
+      "low": "ಕಡಿಮೆ"
+    },
+    "marketTrendLabel": "ಮಾರುಕಟ್ಟೆ ಪ್ರವೃತ್ತಿ",
+    "marketTrendPlaceholder": "ಮಾರುಕಟ್ಟೆ ಪ್ರವೃತ್ತಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "marketTrendOptions": {
+      "high": "ಹೆಚ್ಚಿನ ಬೇಡಿಕೆ",
+      "stable": "ಸ್ಥಿರ",
+      "low": "ಕಡಿಮೆ ಬೆಲೆಗಳ ನಿರೀಕ್ಷೆ"
+    },
+    "estimatedCostLabel": "ಕೃಷಿಯ ಅಂದಾಜು ವೆಚ್ಚ",
+    "estimatedCostPlaceholder": "ಉದಾ., ಪ್ರತಿ ಎಕರೆಗೆ ₹15,000",
+    "analyzeButton": "ಲಾಭ ಮತ್ತು ಅಪಾಯವನ್ನು ವಿಶ್ಲೇಷಿಸಿ",
+    "analyzing": "ವಿಶ್ಲೇಷಿಸಲಾಗುತ್ತಿದೆ...",
+    "analysisResults": "ಭವಿಷ್ಯವಾಣಿ ಫಲಿತಾಂಶಗಳು",
+    "profitPrediction": "ಲಾಭದ ಭವಿಷ್ಯ (ಪ್ರತಿ ಘಟಕಕ್ಕೆ)",
+    "bestCase": "ಉತ್ತಮ ಸಂದರ್ಭ",
+    "worstCase": "ಕೆಟ್ಟ ಸಂದರ್ಭ",
+    "mostLikely": "ಹೆಚ್ಚು ಸಂಭವನೀಯ",
+    "riskAnalysis": "ಅಪಾಯ ವಿಶ್ಲೇಷಣೆ",
+    "riskLevel": "ಒಟ್ಟಾರೆ ಅಪಾಯದ ಮಟ್ಟ",
+    "riskFactors": "ಪ್ರಮುಖ ಅಪಾಯದ ಅಂಶಗಳು",
+    "recommendations": "ಶಿಫಾರಸುಗಳು"
   },
   "chat": {
     "title": "ಕಿಸಾನ್-ಕನೆಕ್ಟ್ ಸಹಾಯಕ",

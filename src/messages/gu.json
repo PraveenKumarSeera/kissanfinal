@@ -41,6 +41,7 @@
     "seedFertilizerRecommender": "બીજ અને ખાતર ભલામણકર્તા",
     "cropCalendar": "પાક કેલેન્ડર",
     "schemeSuggester": "યોજના સૂચક",
+    "profitPredictor": "નફા આગાહી કરનાર",
     "heatSafety": "ગરમીથી સુરક્ષા",
     "healthChecker": "આરોગ્ય તપાસનાર",
     "financialAdvisor": "નાણાકીય સલાહકાર",
@@ -190,6 +191,37 @@
     "requiredDocuments": "જરૂરી દસ્તાવેજો",
     "howToApply": "કેવી રીતે અરજી કરવી",
     "applicationLink": "સત્તાવાર લિંક / હેલ્પલાઇન"
+  },
+  "profitPredictor": {
+    "description": "વાવેતર કરતા પહેલા નફાનું અનુકરણ કરો અને જોખમનું વિશ્લેષણ કરો.",
+    "enterDetails": "વિશ્લેષણ માટે વિગતો દાખલ કરો",
+    "soilFertilityLabel": "માટીની ફળદ્રુપતા",
+    "soilFertilityPlaceholder": "માટીની ફળદ્રુપતા પસંદ કરો",
+    "fertilityOptions": {
+      "high": "ઉચ્ચ",
+      "medium": "મધ્યમ",
+      "low": "નીચી"
+    },
+    "marketTrendLabel": "બજારનો વલણ",
+    "marketTrendPlaceholder": "બજારનો વલણ પસંદ કરો",
+    "marketTrendOptions": {
+      "high": "ઉચ્ચ માંગ",
+      "stable": "સ્થિર",
+      "low": "ઓછી કિંમતોની અપેક્ષા"
+    },
+    "estimatedCostLabel": "ખેતીનો અંદાજિત ખર્ચ",
+    "estimatedCostPlaceholder": "દા.ત., प्रति एकર ₹15,000",
+    "analyzeButton": "નફા અને જોખમનું વિશ્લેષણ કરો",
+    "analyzing": "વિશ્લેષણ કરી રહ્યું છે...",
+    "analysisResults": "આગાહી પરિણામો",
+    "profitPrediction": "નફાની આગાહી (પ્રતિ એકમ)",
+    "bestCase": "શ્રેષ્ઠ સ્થિતિ",
+    "worstCase": "સૌથી ખરાબ સ્થિતિ",
+    "mostLikely": "સૌથી સંભવિત",
+    "riskAnalysis": "જોખમ વિશ્લેષણ",
+    "riskLevel": "એકંદરે જોખમ સ્તર",
+    "riskFactors": "મુખ્ય જોખમ પરિબળો",
+    "recommendations": "ભલામણો"
   },
   "chat": {
     "title": "કિસાન-કનેક્ટ સહાયક",

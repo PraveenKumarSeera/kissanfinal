@@ -42,6 +42,7 @@
     "seedFertilizerRecommender": "बियाणे आणि खत शिफारसकर्ता",
     "cropCalendar": "पीक कॅलेंडर",
     "schemeSuggester": "योजना सूचक",
+    "profitPredictor": "नफा આગાહીकर्ता",
     "heatSafety": "उष्णता सुरक्षा",
     "healthChecker": "आरोग्य तपासणी",
     "financialAdvisor": "आर्थिक सल्लागार",
@@ -191,6 +192,37 @@
     "requiredDocuments": "आवश्यक कागदपत्रे",
     "howToApply": "अर्ज कसा करावा",
     "applicationLink": "अधिकृत लिंक / हेल्पलाइन"
+  },
+  "profitPredictor": {
+    "description": "लागवड करण्यापूर्वी नफ्याचे अनुकरण करा आणि जोखमीचे विश्लेषण करा.",
+    "enterDetails": "विश्लेषणासाठी तपशील प्रविष्ट करा",
+    "soilFertilityLabel": "मातीची सुपीकता",
+    "soilFertilityPlaceholder": "मातीची सुपीकता निवडा",
+    "fertilityOptions": {
+      "high": "उच्च",
+      "medium": "मध्यम",
+      "low": "कमी"
+    },
+    "marketTrendLabel": "बाजाराचा कल",
+    "marketTrendPlaceholder": "बाजाराचा कल निवडा",
+    "marketTrendOptions": {
+      "high": "उच्च मागणी",
+      "stable": "स्थिर",
+      "low": "कमी किमतीची अपेक्षा"
+    },
+    "estimatedCostLabel": "लागवडीचा अंदाजित खर्च",
+    "estimatedCostPlaceholder": "उदा., प्रति एकर ₹15,000",
+    "analyzeButton": "नफा आणि जोखमीचे विश्लेषण करा",
+    "analyzing": "विश्लेषण करत आहे...",
+    "analysisResults": "अंदाज परिणाम",
+    "profitPrediction": "नफा अंदाज (प्रति युनिट)",
+    "bestCase": "सर्वोत्तम परिस्थिती",
+    "worstCase": "सर्वात वाईट परिस्थिती",
+    "mostLikely": "सर्वात संभाव्य",
+    "riskAnalysis": "जोखीम विश्लेषण",
+    "riskLevel": "एकूण जोखीम पातळी",
+    "riskFactors": "मुख्य जोखीम घटक",
+    "recommendations": "शिफारसी"
   },
   "chat": {
     "title": "किसान-कनेक्ट सहाय्यक",

@@ -32,7 +32,8 @@ import {
   GraduationCap,
   Sparkles,
   Camera,
-  Bean
+  Bean,
+  DollarSign
 } from 'lucide-react';
 
 export function SidebarNav() {
@@ -77,6 +78,11 @@ export function SidebarNav() {
           title: t('sidebar.cropCalendar'),
           href: '/crop-calendar',
           icon: CalendarDays,
+        },
+        {
+          title: t('sidebar.profitPredictor'),
+          href: '/profit-predictor',
+          icon: DollarSign,
         },
       ],
     },

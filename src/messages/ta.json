@@ -41,6 +41,7 @@
     "seedFertilizerRecommender": "விதை மற்றும் உர பரிந்துரையாளர்",
     "cropCalendar": "பயிர் நாட்காட்டி",
     "schemeSuggester": "திட்ட பரிந்துரையாளர்",
+    "profitPredictor": "லாப முன்கணிப்பு",
     "heatSafety": "வெப்ப பாதுகாப்பு",
     "healthChecker": "சுகாதார சரிபார்ப்பு",
     "financialAdvisor": "நிதி ஆலோசகர்",
@@ -190,6 +191,37 @@
     "requiredDocuments": "தேவையான ஆவணங்கள்",
     "howToApply": "விண்ணப்பிப்பது எப்படி",
     "applicationLink": "அதிகாரப்பூர்வ இணைப்பு / உதவி எண்"
+  },
+  "profitPredictor": {
+    "description": "நடும் முன் லாபத்தை உருவகப்படுத்தி, ஆபத்தை பகுப்பாய்வு செய்யுங்கள்.",
+    "enterDetails": "பகுப்பாய்விற்கான விவரங்களை உள்ளிடவும்",
+    "soilFertilityLabel": "மண் வளம்",
+    "soilFertilityPlaceholder": "மண் வளத்தைத் தேர்ந்தெடுக்கவும்",
+    "fertilityOptions": {
+      "high": "அதிக",
+      "medium": "நடுத்தர",
+      "low": "குறைந்த"
+    },
+    "marketTrendLabel": "சந்தை போக்கு",
+    "marketTrendPlaceholder": "சந்தை போக்கைத் தேர்ந்தெடுக்கவும்",
+    "marketTrendOptions": {
+      "high": "அதிக தேவை",
+      "stable": "நிலையான",
+      "low": "குறைந்த விலை எதிர்பார்க்கப்படுகிறது"
+    },
+    "estimatedCostLabel": "சாகுபடி செலவு",
+    "estimatedCostPlaceholder": "எ.கா., ஏக்கருக்கு ₹15,000",
+    "analyzeButton": "லாபம் மற்றும் ஆபத்தை பகுப்பாய்வு செய்யவும்",
+    "analyzing": "பகுப்பாய்வு செய்கிறது...",
+    "analysisResults": "முன்கணிப்பு முடிவுகள்",
+    "profitPrediction": "லாப முன்கணிப்பு (ஒரு யூனிட்டுக்கு)",
+    "bestCase": "சிறந்த நிலை",
+    "worstCase": "மோசமான நிலை",
+    "mostLikely": "மிகவும் சாத்தியமான",
+    "riskAnalysis": "ஆபத்து பகுப்பாய்வு",
+    "riskLevel": "ஒட்டுமொத்த ஆபத்து நிலை",
+    "riskFactors": "முக்கிய ஆபத்து காரணிகள்",
+    "recommendations": "பரிந்துரைகள்"
   },
   "chat": {
     "title": "கிசான்-கனெக்ட் உதவியாளர்",

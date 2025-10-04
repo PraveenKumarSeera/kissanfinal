@@ -42,6 +42,7 @@
     "seedFertilizerRecommender": "Seed & Fertilizer Recommender",
     "cropCalendar": "Crop Calendar",
     "schemeSuggester": "Scheme Suggester",
+    "profitPredictor": "Profit Predictor",
     "heatSafety": "Heat Safety",
     "healthChecker": "Health Checker",
     "financialAdvisor": "Financial Advisor",
@@ -191,6 +192,37 @@
     "requiredDocuments": "Required Documents",
     "howToApply": "How to Apply",
     "applicationLink": "Official Link / Helpline"
+  },
+  "profitPredictor": {
+    "description": "Simulate profit and analyze risk before planting.",
+    "enterDetails": "Enter Details for Analysis",
+    "soilFertilityLabel": "Soil Fertility",
+    "soilFertilityPlaceholder": "Select soil fertility",
+    "fertilityOptions": {
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low"
+    },
+    "marketTrendLabel": "Market Trend",
+    "marketTrendPlaceholder": "Select market trend",
+    "marketTrendOptions": {
+      "high": "High Demand",
+      "stable": "Stable",
+      "low": "Low Prices Expected"
+    },
+    "estimatedCostLabel": "Estimated Cost of Cultivation",
+    "estimatedCostPlaceholder": "e.g., ₹15,000 per acre",
+    "analyzeButton": "Analyze Profit & Risk",
+    "analyzing": "Analyzing...",
+    "analysisResults": "Prediction Results",
+    "profitPrediction": "Profit Prediction (per unit)",
+    "bestCase": "Best Case",
+    "worstCase": "Worst Case",
+    "mostLikely": "Most Likely",
+    "riskAnalysis": "Risk Analysis",
+    "riskLevel": "Overall Risk Level",
+    "riskFactors": "Key Risk Factors",
+    "recommendations": "Recommendations"
   },
   "chat": {
     "title": "kissan-connect Assistant",

@@ -12,3 +12,4 @@ import '@/ai/flows/text-to-speech.ts';
 import '@/ai/flows/get-crop-calendar.ts';
 import '@/ai/flows/recommend-seed-and-fertilizer.ts';
 import '@/ai/flows/suggest-government-schemes.ts';
+import '@/ai/flows/predict-profit-and-risk.ts';

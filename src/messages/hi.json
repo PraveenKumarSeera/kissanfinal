@@ -42,6 +42,7 @@
     "seedFertilizerRecommender": "बीज और उर्वरक सिफारिशकर्ता",
     "cropCalendar": "फसल कैलेंडर",
     "schemeSuggester": "योजना सुझावक",
+    "profitPredictor": "लाभ भविष्यवक्ता",
     "heatSafety": "गर्मी से सुरक्षा",
     "healthChecker": "स्वास्थ्य जांच",
     "financialAdvisor": "वित्तीय सलाहकार",
@@ -191,6 +192,37 @@
     "requiredDocuments": "आवश्यक दस्तावेज़",
     "howToApply": "आवेदन कैसे करें",
     "applicationLink": "आधिकारिक लिंक / हेल्पलाइन"
+  },
+  "profitPredictor": {
+    "description": "रोपण से पहले लाभ का अनुकरण करें और जोखिम का विश्लेषण करें।",
+    "enterDetails": "विश्लेषण के लिए विवरण दर्ज करें",
+    "soilFertilityLabel": "मिट्टी की उर्वरता",
+    "soilFertilityPlaceholder": "मिट्टी की उर्वरता चुनें",
+    "fertilityOptions": {
+      "high": "उच्च",
+      "medium": "मध्यम",
+      "low": "कम"
+    },
+    "marketTrendLabel": "बाजार की प्रवृत्ति",
+    "marketTrendPlaceholder": "बाजार की प्रवृत्ति चुनें",
+    "marketTrendOptions": {
+      "high": "उच्च मांग",
+      "stable": "स्थिर",
+      "low": "कम कीमतों की उम्मीद"
+    },
+    "estimatedCostLabel": "खेती की अनुमानित लागत",
+    "estimatedCostPlaceholder": "जैसे, ₹15,000 प्रति एकड़",
+    "analyzeButton": "लाभ और जोखिम का विश्लेषण करें",
+    "analyzing": "विश्लेषण हो रहा है...",
+    "analysisResults": "भविष्यवाणी के परिणाम",
+    "profitPrediction": "लाभ की भविष्यवाणी (प्रति इकाई)",
+    "bestCase": "सर्वोत्तम स्थिति",
+    "worstCase": "सबसे खराब स्थिति",
+    "mostLikely": "सबसे संभावित",
+    "riskAnalysis": "जोखिम विश्लेषण",
+    "riskLevel": "समग्र जोखिम स्तर",
+    "riskFactors": "मुख्य जोखिम कारक",
+    "recommendations": "सिफारिशें"
   },
   "chat": {
     "title": "किसान-कनेक्ट सहायक",

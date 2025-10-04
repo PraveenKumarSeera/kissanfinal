@@ -42,6 +42,7 @@
     "seedFertilizerRecommender": "വിത്തും വളവും ശുപാർശ ചെയ്യുന്നയാൾ",
     "cropCalendar": "വിള കലണ്ടർ",
     "schemeSuggester": "പദ്ധതി ശുപാർശകൻ",
+    "profitPredictor": "ലാഭ പ്രവചന ഉപകരണം",
     "heatSafety": "ചൂട് സുരക്ഷ",
     "healthChecker": "ആരോഗ്യ പരിശോധന",
     "financialAdvisor": "സാമ്പത്തിക ഉപദേഷ്ടാവ്",
@@ -191,6 +192,37 @@
     "requiredDocuments": "ആവശ്യമായ രേഖകൾ",
     "howToApply": "എങ്ങനെ അപേക്ഷിക്കാം",
     "applicationLink": "ഔദ്യോഗിക ലിങ്ക് / ഹെൽപ്പ് ലൈൻ"
+  },
+  "profitPredictor": {
+    "description": "നടീലിന് മുമ്പ് ലാഭം അനുകരിക്കുകയും അപകടസാധ്യത വിശകലനം ചെയ്യുകയും ചെയ്യുക.",
+    "enterDetails": "വിശകലനത്തിനായി വിശദാംശങ്ങൾ നൽകുക",
+    "soilFertilityLabel": "മണ്ണിന്റെ ഫലഭൂയിഷ്ഠത",
+    "soilFertilityPlaceholder": "മണ്ണിന്റെ ഫലഭൂയിഷ്ഠത തിരഞ്ഞെടുക്കുക",
+    "fertilityOptions": {
+      "high": "ഉയർന്ന",
+      "medium": "ഇടത്തരം",
+      "low": "കുറഞ്ഞ"
+    },
+    "marketTrendLabel": "വിപണി പ്രവണത",
+    "marketTrendPlaceholder": "വിപണി പ്രവണത തിരഞ്ഞെടുക്കുക",
+    "marketTrendOptions": {
+      "high": "ഉയർന്ന ഡിമാൻഡ്",
+      "stable": "സ്ഥിരമായ",
+      "low": "കുറഞ്ഞ വില പ്രതീക്ഷിക്കുന്നു"
+    },
+    "estimatedCostLabel": "കൃഷിയുടെ আনুমানিক ব্যয়",
+    "estimatedCostPlaceholder": "ഉദാഹരണത്തിന്, ഏക്കറിന് ₹15,000",
+    "analyzeButton": "ലാഭവും അപകടസാധ്യതയും വിശകലനം ചെയ്യുക",
+    "analyzing": "വിശകലനം ചെയ്യുന്നു...",
+    "analysisResults": "പ്രവചന ഫലങ്ങൾ",
+    "profitPrediction": "ലാഭ പ്രവചനം (ഓരോ യൂണിറ്റിനും)",
+    "bestCase": "മികച്ച സാഹചര്യം",
+    "worstCase": "മോശം സാഹചര്യം",
+    "mostLikely": "ഏറ്റവും സാധ്യതയുള്ളത്",
+    "riskAnalysis": "അപകടസാധ്യത വിശകലനം",
+    "riskLevel": "മൊത്തത്തിലുള്ള അപകടസാധ്യത നില",
+    "riskFactors": "പ്രധാന അപകട ഘടകങ്ങൾ",
+    "recommendations": "ശുപാർശകൾ"
   },
   "chat": {
     "title": "കിസാൻ-കണക്ട് അസിസ്റ്റന്റ്",

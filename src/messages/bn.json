@@ -42,6 +42,7 @@
     "seedFertilizerRecommender": "বীজ ও সার সুপারিশকারী",
     "cropCalendar": "ফসল ক্যালেন্ডার",
     "schemeSuggester": "প্রকল্প পরামর্শক",
+    "profitPredictor": "লাভ ভবিষ্যদ্বাণীকারী",
     "heatSafety": "তাপ নিরাপত্তা",
     "healthChecker": "স্বাস্থ্য পরীক্ষক",
     "financialAdvisor": "আর্থিক উপদেষ্টা",
@@ -191,6 +192,37 @@
     "requiredDocuments": "প্রয়োজনীয় নথি",
     "howToApply": "কিভাবে আবেদন করবেন",
     "applicationLink": "অফিসিয়াল লিঙ্ক / हेल्पलाइन"
+  },
+  "profitPredictor": {
+    "description": "রোপণের আগে লাভ অনুকরণ করুন এবং ঝুঁকি বিশ্লেষণ করুন।",
+    "enterDetails": "বিশ্লেষণের জন্য বিশদ বিবরণ লিখুন",
+    "soilFertilityLabel": "মাটির উর্বরতা",
+    "soilFertilityPlaceholder": "মাটির উর্বরতা নির্বাচন করুন",
+    "fertilityOptions": {
+      "high": "উচ্চ",
+      "medium": "মধ্যম",
+      "low": "নিম্ন"
+    },
+    "marketTrendLabel": "বাজারের প্রবণতা",
+    "marketTrendPlaceholder": "বাজারের প্রবণতা নির্বাচন করুন",
+    "marketTrendOptions": {
+      "high": "উচ্চ চাহিদা",
+      "stable": "স্থিতিশীল",
+      "low": "কম দাম প্রত্যাশিত"
+    },
+    "estimatedCostLabel": "চাষের আনুমানিক ব্যয়",
+    "estimatedCostPlaceholder": "যেমন, প্রতি একর ₹15,000",
+    "analyzeButton": "লাভ ও ঝুঁকি বিশ্লেষণ করুন",
+    "analyzing": "বিশ্লেষণ করা হচ্ছে...",
+    "analysisResults": "ভবিষ্যদ্বাণী ফলাফল",
+    "profitPrediction": "লাভের পূর্বাভাস (প্রতি ইউনিট)",
+    "bestCase": "সেরা পরিস্থিতি",
+    "worstCase": "সবচেয়ে খারাপ পরিস্থিতি",
+    "mostLikely": "সবচেয়ে সম্ভাব্য",
+    "riskAnalysis": "ঝুঁকি বিশ্লেষণ",
+    "riskLevel": "সামগ্রিক ঝুঁকির স্তর",
+    "riskFactors": "মূল ঝুঁকি উপাদান",
+    "recommendations": "সুপারিশসমূহ"
   },
   "chat": {
     "title": "কিসান-কানেক্ট सहायक",
