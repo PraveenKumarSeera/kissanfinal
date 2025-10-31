@@ -11,6 +11,7 @@ import { useState, useCallback, useMemo, useRef, useEffect } from "react";
 import { useDropzone } from 'react-dropzone';
 import { useToast } from "@/hooks/use-toast";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
+import { Label } from "@/components/ui/label";
 
 type InputMode = 'upload' | 'camera';
 
@@ -27,21 +28,7 @@ export default function SoilAnalysisPage() {
     const videoRef = useRef<HTMLVideoElement>(null);
     const canvasRef = useRef<HTMLCanvasElement>(null);
     
-    useEffect(() => {
-        if (inputMode === 'camera' && hasCameraPermission === null) {
-            getCameraPermission();
-        }
-
-        return () => {
-            // Stop camera stream when component unmounts or mode changes
-            if (videoRef.current?.srcObject) {
-                const stream = videoRef.current.srcObject as MediaStream;
-                stream.getTracks().forEach(track => track.stop());
-            }
-        }
-    }, [inputMode]);
-
-    const getCameraPermission = async () => {
+    const getCameraPermission = useCallback(async () => {
         if (!navigator.mediaDevices?.getUserMedia) {
             setHasCameraPermission(false);
             toast({
@@ -55,7 +42,7 @@ export default function SoilAnalysisPage() {
             const stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' } });
             setHasCameraPermission(true);
             if (videoRef.current) {
-            videoRef.current.srcObject = stream;
+                videoRef.current.srcObject = stream;
             }
         } catch (error) {
             console.error('Error accessing camera:', error);
@@ -66,7 +53,22 @@ export default function SoilAnalysisPage() {
                 description: t('diseaseDetection.cameraPermission'),
             });
         }
-    };
+    }, [t, toast]);
+
+    useEffect(() => {
+        if (inputMode === 'camera' && hasCameraPermission === null) {
+            getCameraPermission();
+        }
+
+        return () => {
+            // Stop camera stream when component unmounts or mode changes
+            if (videoRef.current?.srcObject) {
+                const stream = videoRef.current.srcObject as MediaStream;
+                stream.getTracks().forEach(track => track.stop());
+            }
+        }
+    }, [inputMode, hasCameraPermission, getCameraPermission]);
+
 
     const onDrop = useCallback((acceptedFiles: File[]) => {
         if (acceptedFiles.length > 0) {

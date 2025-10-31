@@ -41,11 +41,13 @@ const prompt = ai.definePrompt({
 
 Respond in the language: {{{language}}}
 
-{% if audioDataUri %}
+{{#if audioDataUri}}
 User audio: {{media url=audioDataUri}}
-{% else %}
-User: {{{text}}}
-{% endif %}`,
+I will provide the transcription of the audio.
+User:
+{{/if}}
+{{{text}}}
+`,
 });
 
 const getChatResponseFlow = ai.defineFlow(
@@ -60,7 +62,6 @@ const getChatResponseFlow = ai.defineFlow(
     // If audio is provided, transcribe it to text first.
     if (input.audioDataUri) {
       const {text} = await ai.generate({
-        model: 'googleai/whisper-1',
         prompt: [{media: {url: input.audioDataUri}}],
       });
       inputText = text;
