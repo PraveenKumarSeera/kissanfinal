@@ -43,7 +43,8 @@
     "crop": "Crop",
     "price": "Price / Quintal",
     "market": "Market",
-    "loading": "Loading..."
+    "loading": "Loading...",
+    "searchCrop": "Search for a crop..."
   },
   "sidebar": {
     "dashboard": "Dashboard",

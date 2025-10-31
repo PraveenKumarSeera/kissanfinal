@@ -43,7 +43,8 @@
     "crop": "ಬೆಳೆ",
     "price": "ಬೆಲೆ / ಕ್ವಿಂಟಾಲ್",
     "market": "ಮಾರುಕಟ್ಟೆ",
-    "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ..."
+    "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ...",
+    "searchCrop": "ಬೆಳೆಗಾಗಿ ಹುಡುಕಿ..."
   },
   "sidebar": {
     "dashboard": "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
@@ -62,7 +63,7 @@
     "marketplace": "ಮಾರುಕಟ್ಟೆ",
     "farmersMarket": "ರೈತರ ಮಾರುಕಟ್ಟೆ",
     "communityHub": "ಸಮುದಾಯ ಕೇಂದ್ರ",
-    "resources": "ಸಂಪನ್ಮೂಲಗಳು",
+    "resources": "ಸಂಪನ್ಮೂలಗಳು",
     "learningHub": "ಕಲಿಕಾ ಕೇಂದ್ರ",
     "mentalWellness": "ಮಾನಸಿಕ ಸ್ವಾಸ್ಥ್ಯ",
     "photoGuide": "ಫೋಟೋ ಮಾರ್ಗದರ್ಶಿ",
@@ -163,7 +164,7 @@
   },
   "cropCalendar": {
     "description": "ಬಿತ್ತನೆ, ಗೊಬ್ಬರ ಹಾಕುವುದು ಮತ್ತು ಕೊಯ್ಲುಗಾಗಿ ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಜ್ಞಾಪನೆಗಳನ್ನು ಪಡೆಯಿರಿ.",
-    "generateTitle": "ಬೆಳೆ ಕ್ಯಾಲೆಂಡರ್ ರಚಿಸಿ",
+    "generateTitle": "ಬೆಳೆ ಕ್ಯಾಲೆండರ್ ರಚಿಸಿ",
     "regionLabel": "ಪ್ರದೇಶ",
     "cropLabel": "ಬೆಳೆ",
     "cropPlaceholder": "ಉದಾ., ಗೋಧಿ",

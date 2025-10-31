@@ -19,10 +19,13 @@ import { GetMarketPricesInputSchema, GetMarketPricesOutputSchema, GetMarketPrice
 const allMarketData: Record<string, MarketPrice[]> = {
   'Maharashtra': [
     { crop: 'Onion', price: 2500, market: 'Nashik' },
+    { crop: 'Tomato', price: 1800, market: 'Pune' },
     { crop: 'Sugarcane', price: 3150, market: 'Kolhapur' },
     { crop: 'Cotton', price: 7100, market: 'Nagpur' },
     { crop: 'Grapes', price: 6000, market: 'Sangli' },
     { crop: 'Soybean', price: 4500, market: 'Latur' },
+    { crop: 'Spinach', price: 1200, market: 'Mumbai' },
+    { crop: 'Cauliflower', price: 1500, market: 'Aurangabad' },
   ],
   'Uttar Pradesh': [
     { crop: 'Wheat', price: 2275, market: 'Lucknow' },
@@ -30,6 +33,8 @@ const allMarketData: Record<string, MarketPrice[]> = {
     { crop: 'Potato', price: 1800, market: 'Agra' },
     { crop: 'Paddy (Rice)', price: 2183, market: 'Varanasi' },
     { crop: 'Mango', price: 8000, market: 'Saharanpur' },
+    { crop: 'Cauliflower', price: 1400, market: 'Kanpur' },
+    { crop: 'Tomato', price: 1700, market: 'Prayagraj' },
   ],
   'Karnataka': [
     { crop: 'Coffee', price: 15000, market: 'Chikmagalur' },
@@ -37,12 +42,16 @@ const allMarketData: Record<string, MarketPrice[]> = {
     { crop: 'Tomato', price: 2000, market: 'Bengaluru' },
     { crop: 'Maize', price: 2090, market: 'Davanagere' },
     { crop: 'Areca nut', price: 55000, market: 'Shivamogga' },
+    { crop: 'Onion', price: 2600, market: 'Hubli' },
+    { crop: 'Potato', price: 1900, market: 'Kolar' },
   ],
   'Punjab': [
     { crop: 'Wheat', price: 2275, market: 'Ludhiana' },
     { crop: 'Paddy (Rice)', price: 2183, market: 'Amritsar' },
     { crop: 'Cotton', price: 7000, market: 'Bathinda' },
     { crop: 'Maize', price: 2100, market: 'Hoshiarpur' },
+    { crop: 'Potato', price: 1600, market: 'Jalandhar' },
+    { crop: 'Cauliflower', price: 1300, market: 'Patiala' },
   ],
   'Default': [
     { crop: 'Onion', price: 2500, market: 'Nashik' },
@@ -50,6 +59,8 @@ const allMarketData: Record<string, MarketPrice[]> = {
     { crop: 'Tomato', price: 2000, market: 'Bengaluru' },
     { crop: 'Wheat', price: 2275, market: 'Ludhiana' },
     { crop: 'Paddy (Rice)', price: 2183, market: 'Karnal' },
+    { crop: 'Spinach', price: 1100, market: 'Delhi' },
+    { crop: 'Cauliflower', price: 1450, market: 'Jaipur' },
   ]
 };
 
