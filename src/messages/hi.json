@@ -24,7 +24,7 @@
     "diseaseForecastDesc": "उच्च आर्द्रता और मध्यम तापमान से पाउडरी मिल्ड्यू का खतरा बढ़ जाता है। अपनी फसलों पर कड़ी नजर रखें।",
     "dailyTip": "दैनिक खेती युक्ति",
     "quickAccess": "त्वरित पहुँच",
-    "marketPrices": "बाजार मूल्य",
+    "marketPrices": "लाइव बाजार मूल्य",
     "infoHub": {
         "title": "सूचना केंद्र",
         "news": "कृषि समाचार",
@@ -252,6 +252,12 @@
     "analysisResults": "विश्लेषण परिणाम",
     "simplifiedExplanation": "सरलीकृत स्पष्टीकरण",
     "translatedText": "पूर्ण अनुवादित पाठ"
+  },
+  "communityHub": {
+    "description": "अन्य किसानों से जुड़ें, प्रश्न पूछें, और सलाह साझा करें।",
+    "createPost": "पोस्ट बनाएं",
+    "postPlaceholder": "किसान, आपके मन में क्या है?",
+    "submitPost": "पोस्ट जमा करें"
   },
   "chat": {
     "title": "किसान-कनेक्ट सहायक",

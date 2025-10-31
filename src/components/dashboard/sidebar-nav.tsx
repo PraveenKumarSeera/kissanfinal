@@ -109,7 +109,6 @@ export function SidebarNav() {
           title: t('sidebar.communityHub'),
           href: '/community',
           icon: CircleHelp,
-          disabled: true,
         },
       ],
     },

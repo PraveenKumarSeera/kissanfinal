@@ -24,7 +24,7 @@
     "diseaseForecastDesc": "High humidity and moderate temperatures increase the risk of Powdery Mildew. Monitor your crops closely.",
     "dailyTip": "Daily Farming Tip",
     "quickAccess": "Quick Access",
-    "marketPrices": "Market Prices",
+    "marketPrices": "Live Market Prices",
     "infoHub": {
         "title": "Information Hub",
         "news": "Agricultural News",
@@ -252,6 +252,12 @@
     "analysisResults": "Analysis Results",
     "simplifiedExplanation": "Simplified Explanation",
     "translatedText": "Full Translated Text"
+  },
+   "communityHub": {
+    "description": "Connect with other farmers, ask questions, and share advice.",
+    "createPost": "Create Post",
+    "postPlaceholder": "What's on your mind, farmer?",
+    "submitPost": "Submit Post"
   },
   "chat": {
     "title": "kissan-connect Assistant",

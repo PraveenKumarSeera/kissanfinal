@@ -23,7 +23,7 @@
     "diseaseForecastDesc": "વધુ ભેજ અને મધ્યમ તાપમાન પાવડરી મિલ્ડ્યુનું જોખમ વધારે છે. તમારા પાક પર નજીકથી નજર રાખો.",
     "dailyTip": "દૈનિક ખેતી ટિપ",
     "quickAccess": "ઝડપી ઍક્સેસ",
-    "marketPrices": "બજાર ભાવ",
+    "marketPrices": "જીવંત બજાર ભાવ",
     "infoHub": {
         "title": "માહિતી કેન્દ્ર",
         "news": "ખેતી સમાચાર",
@@ -251,6 +251,12 @@
     "analysisResults": "વિશ્લેષણ પરિણામો",
     "simplifiedExplanation": "સરળ સમજૂતી",
     "translatedText": "સંપૂર્ણ અનુવાદિત લખાણ"
+  },
+  "communityHub": {
+    "description": "અન્ય ખેડૂતો સાથે જોડાઓ, પ્રશ્નો પૂછો અને સલાહ શેર કરો.",
+    "createPost": "પોસ્ટ બનાવો",
+    "postPlaceholder": "ખેડૂત, તમારા મનમાં શું છે?",
+    "submitPost": "પોસ્ટ સબમિટ કરો"
   },
   "chat": {
     "title": "કિસાન-કનેક્ટ સહાયક",
