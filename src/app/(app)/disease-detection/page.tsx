@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { ReadAloudButton } from "@/components/read-aloud-button";
+import { Label } from "@/components/ui/label";
 import { Loader2, UploadCloud, Leaf, CheckCircle, XCircle, Camera, Upload } from 'lucide-react';
 import Image from "next/image";
 import { useState, useCallback, useMemo, useRef, useEffect } from "react";
