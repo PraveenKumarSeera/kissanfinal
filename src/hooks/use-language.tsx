@@ -22,7 +22,7 @@ type LanguageContextType = {
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [language, setLanguage] = useState('hi');
+  const [language, setLanguage] = useState('en');
   const [isMounted, setIsMounted] = useState(false);
 
   useEffect(() => {
@@ -43,7 +43,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   };
 
   const t = (key: string, options?: { returnObjects: boolean }): any => {
-    const effectiveLanguage = isMounted ? language : 'hi';
+    const effectiveLanguage = isMounted ? language : 'en';
     const keys = key.split('.');
     let result = translations[effectiveLanguage];
     
