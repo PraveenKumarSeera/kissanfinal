@@ -5,7 +5,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import { Thermometer, Droplets, Wind, CloudSun, Leaf, Lightbulb } from 'lucide-react';
 import { QuickAccess } from '@/components/dashboard/quick-access';
-import { MarketPrices } from '@/components/dashboard/market-prices';
+import { LiveMarketPrices } from '@/components/dashboard/live-market-prices';
 import { InfoHub } from '@/components/dashboard/info-hub';
 
 export default function DashboardPage() {
@@ -14,7 +14,7 @@ export default function DashboardPage() {
   return (
     <div className="flex-1 space-y-4">
       <div className="space-y-2">
-        <h1 className="text-3xl font-bold tracking-tight font-headline">{t('sidebar.dashboard')}</h1>
+        <h1 className="text-3xl font-bold tracking-tight font-headline">{t('appName')}</h1>
         <p className="text-muted-foreground">{t('dashboard.welcome')}</p>
       </div>
 
@@ -79,7 +79,7 @@ export default function DashboardPage() {
       <QuickAccess />
 
       <div className="grid gap-4 lg:grid-cols-2">
-        <MarketPrices />
+        <LiveMarketPrices />
         <InfoHub />
       </div>
     </div>

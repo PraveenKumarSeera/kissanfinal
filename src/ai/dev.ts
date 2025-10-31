@@ -14,3 +14,4 @@ import '@/ai/flows/recommend-seed-and-fertilizer.ts';
 import '@/ai/flows/suggest-government-schemes.ts';
 import '@/ai/flows/predict-profit-and-risk.ts';
 import '@/ai/flows/translate-document.ts';
+import '@/ai/flows/get-market-prices.ts';
