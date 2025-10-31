@@ -7,34 +7,12 @@
  * for retrieving market price data for a given state.
  *
  * - getMarketPrices - The main flow function that orchestrates fetching prices.
- * - GetMarketPricesInput - The Zod schema for the input to the flow.
- * - GetMarketPricesOutput - The Zod schema for the output of the flow.
- * - MarketPrice - A TypeScript type for a single market price entry.
  */
 
 import { ai } from '@/ai/genkit';
 import { z } from 'genkit';
+import { GetMarketPricesInputSchema, GetMarketPricesOutputSchema, GetMarketPricesInput, GetMarketPricesOutput, MarketPrice } from '@/ai/types';
 
-// Defines the schema for a single market price entry
-const MarketPriceSchema = z.object({
-  crop: z.string().describe('The name of the crop.'),
-  price: z.number().describe('The price of the crop per quintal in INR.'),
-  market: z.string().describe('The market (mandi) where the price was recorded.'),
-});
-
-export type MarketPrice = z.infer<typeof MarketPriceSchema>;
-
-// Defines the input schema for the flow, which is the state
-export const GetMarketPricesInputSchema = z.object({
-  state: z.string().describe('The Indian state for which to fetch market prices (e.g., "Maharashtra").'),
-});
-export type GetMarketPricesInput = z.infer<typeof GetMarketPricesInputSchema>;
-
-// Defines the output schema for the flow, which is a list of prices
-export const GetMarketPricesOutputSchema = z.object({
-  prices: z.array(MarketPriceSchema).describe('A list of live market prices for the specified state.'),
-});
-export type GetMarketPricesOutput = z.infer<typeof GetMarketPricesOutputSchema>;
 
 // This is a placeholder dataset. In a real application, this would be replaced
 // by a live API call inside the `getLiveMarketData` tool.

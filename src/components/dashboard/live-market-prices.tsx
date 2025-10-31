@@ -2,7 +2,8 @@
 
 import { useLanguage } from "@/hooks/use-language";
 import { useLocation } from "@/hooks/use-location";
-import { getMarketPrices, type MarketPrice } from "@/ai/flows/get-market-prices";
+import { getMarketPrices } from "@/ai/flows/get-market-prices";
+import { MarketPrice } from "@/ai/types";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { Skeleton } from "@/components/ui/skeleton";
